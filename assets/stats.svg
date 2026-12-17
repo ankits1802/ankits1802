@@ -12,25 +12,25 @@
 </defs>
 <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
 <text class="mono" x="44" y="58" fill="#7dd3fc" font-size="17" letter-spacing="3">TELEMETRY</text>
-<text class="mono" x="1156" y="58" fill="#64748b" font-size="15" text-anchor="end">auto-updated daily · 2026-12-16</text>
+<text class="mono" x="1156" y="58" fill="#64748b" font-size="15" text-anchor="end">auto-updated daily · 2026-12-17</text>
 <g class="fade" style="animation-delay:0.1s">
   <rect x="44" y="96" width="184" height="104" rx="14" fill="#0f172a" stroke="#7dd3fc" stroke-opacity=".35"/>
-  <text class="sans" x="62" y="150" fill="#7dd3fc" font-size="36" font-weight="800">16,393</text>
+  <text class="sans" x="62" y="150" fill="#7dd3fc" font-size="36" font-weight="800">16,944</text>
   <text class="sans" x="62" y="180" fill="#94a3b8" font-size="15">Contributions · last year</text>
 </g>
 <g class="fade" style="animation-delay:0.22s">
   <rect x="244" y="96" width="184" height="104" rx="14" fill="#0f172a" stroke="#c4b5fd" stroke-opacity=".35"/>
-  <text class="sans" x="262" y="150" fill="#c4b5fd" font-size="36" font-weight="800">16,505</text>
+  <text class="sans" x="262" y="150" fill="#c4b5fd" font-size="36" font-weight="800">17,056</text>
   <text class="sans" x="262" y="180" fill="#94a3b8" font-size="15">All-time contributions</text>
 </g>
 <g class="fade" style="animation-delay:0.33999999999999997s">
   <rect x="444" y="96" width="184" height="104" rx="14" fill="#0f172a" stroke="#34d399" stroke-opacity=".35"/>
-  <text class="sans" x="462" y="150" fill="#34d399" font-size="36" font-weight="800">15,256</text>
+  <text class="sans" x="462" y="150" fill="#34d399" font-size="36" font-weight="800">15,530</text>
   <text class="sans" x="462" y="180" fill="#94a3b8" font-size="15">Commits</text>
 </g>
 <g class="fade" style="animation-delay:0.45999999999999996s">
   <rect x="44" y="214" width="184" height="104" rx="14" fill="#0f172a" stroke="#fbbf24" stroke-opacity=".35"/>
-  <text class="sans" x="62" y="268" fill="#fbbf24" font-size="36" font-weight="800">563</text>
+  <text class="sans" x="62" y="268" fill="#fbbf24" font-size="36" font-weight="800">566</text>
   <text class="sans" x="62" y="298" fill="#94a3b8" font-size="15">Pull requests</text>
 </g>
 <g class="fade" style="animation-delay:0.58s">
@@ -44,13 +44,13 @@
   <text class="sans" x="462" y="298" fill="#94a3b8" font-size="15">Public repos</text>
 </g>
 <text class="mono" x="700" y="96" fill="#94a3b8" font-size="15" letter-spacing="2">LANGUAGES · OWN + CONTRIBUTED REPOS</text>
-<g clip-path="url(#bar)"><rect x="700" y="112" width="456" height="16" fill="#1e293b"/><rect x="700" y="112" width="211.44885771574297" height="16" fill="#3178c6"/><rect x="911.448857715743" y="112" width="181.69180187296465" height="16" fill="#3572A5"/><rect x="1093.1406595887076" y="112" width="46.179954175412774" height="16" fill="#A97BFF"/><rect x="1139.3206137641205" y="112" width="10.804773064435185" height="16" fill="#f1e05a"/><rect x="1150.1253868285557" y="112" width="2" height="16" fill="#336790"/><rect x="1151.7358058515226" y="112" width="2" height="16" fill="#844FBA"/></g>
+<g clip-path="url(#bar)"><rect x="700" y="112" width="456" height="16" fill="#1e293b"/><rect x="700" y="112" width="210.90714036858847" height="16" fill="#3178c6"/><rect x="910.9071403685884" y="112" width="182.61417097588776" height="16" fill="#3572A5"/><rect x="1093.521311344476" y="112" width="45.856492904000696" height="16" fill="#A97BFF"/><rect x="1139.3778042484769" y="112" width="10.72909248624609" height="16" fill="#f1e05a"/><rect x="1150.106896734723" y="112" width="2" height="16" fill="#336790"/><rect x="1151.7060357944683" y="112" width="2" height="16" fill="#844FBA"/></g>
 <circle cx="708" cy="166" r="7" fill="#3178c6"/>
 <text class="sans" x="724" y="172" fill="#e2e8f0" font-size="17" font-weight="600">TypeScript</text>
-<text class="mono" x="922" y="172" fill="#94a3b8" font-size="15" text-anchor="end">46.4%</text>
+<text class="mono" x="922" y="172" fill="#94a3b8" font-size="15" text-anchor="end">46.3%</text>
 <circle cx="940" cy="166" r="7" fill="#3572A5"/>
 <text class="sans" x="956" y="172" fill="#e2e8f0" font-size="17" font-weight="600">Python</text>
-<text class="mono" x="1154" y="172" fill="#94a3b8" font-size="15" text-anchor="end">39.8%</text>
+<text class="mono" x="1154" y="172" fill="#94a3b8" font-size="15" text-anchor="end">40.0%</text>
 <circle cx="708" cy="210" r="7" fill="#A97BFF"/>
 <text class="sans" x="724" y="216" fill="#e2e8f0" font-size="17" font-weight="600">Kotlin</text>
 <text class="mono" x="922" y="216" fill="#94a3b8" font-size="15" text-anchor="end">10.1%</text>
