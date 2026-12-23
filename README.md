@@ -466,7 +466,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <img src="assets/icons/award.svg" width="22" align="top" alt=""/>&nbsp; <b>Departmental Rank 1</b>: Bihar Engineering University (2025)<br/><br/>
 <img src="assets/icons/book.svg" width="22" align="top" alt=""/>&nbsp; <b>NPTEL Topper</b>: the route to research at IIT Kharagpur (2024)<br/><br/>
 <img src="assets/icons/flask-conical.svg" width="22" align="top" alt=""/>&nbsp; <b>Amazon ML Summer School</b>: sub-0.3% selection rate<br/><br/>
-<img src="assets/icons/swords.svg" width="22" align="top" alt=""/>&nbsp; <b>Elite LeetCoder</b>: 2,100+ problems, all-time rank under 1,500 of 50M+
+<img src="assets/icons/swords.svg" width="22" align="top" alt=""/>&nbsp; <b>Elite LeetCoder</b>: 3,000+ problems, all-time rank of 300 among 50M+
 </td>
 <td width="50%" valign="top">
 <img src="assets/icons/cloud.svg" width="22" align="top" alt=""/>&nbsp; <b>Google Cloud Professional Machine Learning Engineer</b> (2026)<br/><br/>
