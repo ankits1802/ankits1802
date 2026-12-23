@@ -5,10 +5,10 @@ on:
     inputs:
       fps:
         description: Frames per second
-        default: "24"
+        default: "20"
       quality:
         description: WebP quality
-        default: "68"
+        default: "64"
   push:
     branches-ignore: [main]
     paths: ["site/**", ".github/scripts/render-hero.mjs", ".github/workflows/hero.yml"]
@@ -21,8 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      FPS: ${{ inputs.fps || '24' }}
-      QUALITY: ${{ inputs.quality || '68' }}
+      FPS: ${{ inputs.fps || '20' }}
+      QUALITY: ${{ inputs.quality || '64' }}
       DPR: "1.5"
     steps:
       - uses: actions/checkout@v7
