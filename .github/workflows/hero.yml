@@ -1,0 +1,50 @@
+name: Render hero
+
+on:
+  workflow_dispatch:
+    inputs:
+      fps:
+        description: Frames per second
+        default: "24"
+      quality:
+        description: WebP quality
+        default: "70"
+  push:
+    branches-ignore: [main]
+    paths: ["site/**", ".github/scripts/render-hero.mjs", ".github/workflows/hero.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      FPS: ${{ inputs.fps || '24' }}
+      QUALITY: ${{ inputs.quality || '70' }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Install the WebP tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq webp
+      - name: Install Chromium
+        run: npm install --no-save --no-package-lock playwright@1.66.1 && npx playwright install --with-deps chromium
+      - name: Render every frame
+        run: node .github/scripts/render-hero.mjs
+      - name: Encode the loop
+        run: |
+          mkdir -p out
+          img2webp -loop 0 -lossy -q "$QUALITY" -m 6 -d $(( 1000 / FPS )) hero-frames/f*.png -o out/hero.webp
+          count=$(ls hero-frames | wc -l)
+          for k in 0 1 2 3 4 5 6 7; do
+            i=$(( k * count / 8 ))
+            cp "hero-frames/f$(printf '%04d' "$i").png" "out/still-$k.png"
+          done
+          ls -la out
+      - uses: actions/upload-artifact@v7
+        with:
+          name: hero
+          path: out

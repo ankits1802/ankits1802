@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ankit Kumar · From craft to intelligence</title>
+<meta name="description" content="Ankit Kumar builds AI systems end to end, and the digital platforms that document and explain India's crafts at IIT Kharagpur.">
+<meta name="theme-color" content="#060914">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js" } }
+</script>
+<style>
+  :root {
+    --bg: #060914;
+    --ink: #eef2f8;
+    --muted: #94a3b8;
+    --faint: rgba(148, 163, 184, 0.55);
+    --gold: oklch(0.85 0.11 86);
+    --violet: oklch(0.72 0.17 305);
+    --line: rgba(148, 163, 184, 0.14);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  body { min-height: 100%; background:
+    radial-gradient(80% 60% at 70% 30%, rgba(76, 29, 149, 0.16), transparent 70%),
+    radial-gradient(60% 50% at 20% 90%, rgba(161, 98, 7, 0.08), transparent 70%),
+    var(--bg); }
+  a { color: inherit; }
+
+  .top { position: fixed; inset: 0 0 auto 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; padding: 22px clamp(20px, 5vw, 64px); font: 500 12px/1 "JetBrains Mono", monospace; letter-spacing: 0.16em; text-transform: uppercase; }
+  .top .mark { color: var(--ink); text-decoration: none; }
+  .top nav { display: flex; gap: clamp(14px, 2.4vw, 28px); }
+  .top nav a { color: var(--muted); text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 3px; transition: color .2s, border-color .2s; }
+  .top nav a:hover, .top nav a:focus-visible { color: var(--ink); border-color: var(--gold); outline: none; }
+
+  .story { position: relative; height: 330vh; }
+  .sticky { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; padding: 0 clamp(20px, 6vw, 96px); }
+  .stage-wrap { grid-column: 2; grid-row: 1; display: grid; place-items: center; }
+  .host { position: relative; width: min(46vmin, 400px); aspect-ratio: 1; }
+  .layer { position: absolute; pointer-events: none; will-change: transform, opacity; }
+  .mandala { inset: -36%; visibility: hidden; -webkit-mask: url(mandala.svg) center / contain no-repeat; mask: url(mandala.svg) center / contain no-repeat; }
+  @supports (mask-size: contain) or (-webkit-mask-size: contain) { .mandala { visibility: visible; } }
+  .ring { background: radial-gradient(closest-side, transparent 42%, oklch(0.85 0.11 86 / 0.8) 56%, oklch(0.78 0.135 84 / 0.62) 100%); }
+  .core { background: radial-gradient(closest-side, oklch(0.9 0.08 88 / 0.92) 28%, oklch(0.85 0.11 86 / 0.85) 44%, transparent 58%); }
+  .glow { inset: -12%; border-radius: 50%; background: radial-gradient(closest-side, oklch(0.56 0.205 305 / 0.5), oklch(0.47 0.198 305 / 0.2) 55%, transparent 78%); }
+  .orb { inset: 0; }
+  .disc { position: absolute; inset: 16px; border-radius: 50%; opacity: 0.8; background: radial-gradient(closest-side, oklch(0.56 0.205 305 / 0.5), oklch(0.4 0.18 305 / 0.25) 55%, transparent 72%); }
+  .orb canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+  .copy { grid-column: 1; grid-row: 1; position: relative; height: 340px; }
+  .beat { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; will-change: opacity, transform; }
+  .eyebrow { font: 500 12px/1 "JetBrains Mono", monospace; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); }
+  h1 { font: 400 clamp(60px, 8.4vw, 118px)/0.92 "Instrument Serif", Georgia, serif; letter-spacing: -0.012em; margin-top: 18px;
+    background: linear-gradient(100deg, #fbf7ee 0%, #f3e3b6 45%, #d8c4ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .roles { margin-top: 18px; font: 400 16px/1.65 Inter, sans-serif; color: var(--muted); }
+  .roles b { color: var(--ink); font-weight: 500; }
+  .num { font: 500 13px/1 "JetBrains Mono", monospace; letter-spacing: 0.2em; color: var(--accent); }
+  .word { font: italic 400 clamp(64px, 9vw, 128px)/0.95 "Instrument Serif", serif; margin-top: 10px; color: var(--ink); }
+  .line { margin-top: 18px; max-width: 30ch; font: 400 18px/1.55 Inter, sans-serif; color: var(--muted); }
+  .craft { --accent: var(--gold); }
+  .intel { --accent: var(--violet); }
+  .cue { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); font: 500 11px/1 "JetBrains Mono", monospace; letter-spacing: 0.3em; text-transform: uppercase; color: var(--faint); display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .cue::after { content: ""; width: 1px; height: 38px; background: linear-gradient(var(--faint), transparent); animation: drip 2.2s ease-in-out infinite; transform-origin: top; }
+  @keyframes drip { 0% { transform: scaleY(0); } 60% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+
+  .work { position: relative; padding: 18vh clamp(20px, 6vw, 96px) 12vh; max-width: 1240px; margin: 0 auto; }
+  .work h2 { font: 400 clamp(40px, 5vw, 64px)/1 "Instrument Serif", serif; }
+  .work .lede { margin-top: 14px; color: var(--muted); max-width: 56ch; line-height: 1.65; }
+  .grid { margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+  .item { display: block; padding: 26px 24px 28px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-decoration: none; transition: background .25s; }
+  .item:hover, .item:focus-visible { background: rgba(148, 163, 184, 0.05); outline: none; }
+  .item .kind { font: 500 11px/1 "JetBrains Mono", monospace; letter-spacing: 0.2em; text-transform: uppercase; color: var(--faint); }
+  .item h3 { margin-top: 14px; font: 400 28px/1.1 "Instrument Serif", serif; }
+  .item p { margin-top: 10px; color: var(--muted); font-size: 14.5px; line-height: 1.6; }
+  .item .go { margin-top: 16px; display: inline-block; font: 500 12px/1 "JetBrains Mono", monospace; color: var(--gold); letter-spacing: 0.08em; }
+  footer { padding: 0 clamp(20px, 6vw, 96px) 56px; max-width: 1240px; margin: 0 auto; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--faint); font: 400 12px/1.6 "JetBrains Mono", monospace; }
+
+  @media (max-width: 820px) {
+    .sticky { grid-template-columns: 1fr; grid-template-rows: 1fr auto; padding-top: 72px; padding-bottom: 72px; }
+    .stage-wrap { grid-column: 1; grid-row: 1; }
+    .host { width: min(56vw, 300px); }
+    .copy { grid-column: 1; grid-row: 2; height: 230px; }
+    .beat { justify-content: flex-start; }
+    h1 { font-size: 64px; }
+    .word { font-size: 64px; }
+    .line { font-size: 16px; }
+  }
+
+  html.capture, body.capture { background: transparent; }
+  body.capture .top, body.capture .cue, body.capture .work, body.capture footer, body.capture .story > .spacer { display: none; }
+  body.capture .story { height: auto; }
+  body.capture .sticky { position: relative; width: 1200px; height: 430px; border-radius: 24px; padding: 0 56px 0 64px; grid-template-columns: 560px 1fr;
+    background: radial-gradient(70% 90% at 76% 50%, rgba(76, 29, 149, 0.24), transparent 70%), radial-gradient(50% 70% at 0% 100%, rgba(161, 98, 7, 0.1), transparent 70%), var(--bg);
+    box-shadow: inset 0 0 0 1px rgba(148, 163, 184, 0.14); }
+  body.capture .host { width: 250px; }
+  body.capture .copy { height: 330px; }
+  body.capture h1 { font-size: 96px; }
+  body.capture .roles { font-size: 15.5px; }
+  .pair { margin-top: 28px; display: flex; align-items: baseline; gap: 14px; font: italic 400 34px/1 "Instrument Serif", serif; }
+  .pair .arrow { font: 400 16px/1 "JetBrains Mono", monospace; color: var(--faint); font-style: normal; }
+  .pair .c { color: var(--gold); }
+  .pair .i { color: var(--violet); }
+  body:not(.capture) .pair { display: none; }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="https://github.com/ankits1802">ankits1802</a>
+  <nav>
+    <a href="https://github.com/ankits1802">GitHub</a>
+    <a href="https://www.linkedin.com/in/ankits1802/">LinkedIn</a>
+    <a href="mailto:ankits1802@gmail.com">Email</a>
+  </nav>
+</header>
+
+<main>
+  <section class="story" id="story">
+    <div class="sticky">
+      <div class="stage-wrap">
+        <div class="host" id="host">
+          <div class="layer mandala ring" id="ring" aria-hidden="true"></div>
+          <div class="layer mandala core" id="core" aria-hidden="true"></div>
+          <div class="layer glow" id="glow" aria-hidden="true"></div>
+          <div class="layer orb" id="orb" aria-hidden="true">
+            <div class="disc"></div>
+            <canvas id="orb-canvas"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="copy">
+        <div class="beat" id="beat-intro">
+          <p class="eyebrow">AI systems · Research · Craft</p>
+          <h1>Ankit Kumar</h1>
+          <p class="roles"><b>Senior AI Engineer</b>, Skai Lama<br><b>Researcher &amp; AI/ML Engineer</b>, AI CoE · IIT Kharagpur</p>
+          <p class="pair" id="pair"><span class="c" id="pair-c">Craft</span><span class="arrow">→</span><span class="i" id="pair-i">Intelligence</span></p>
+        </div>
+        <div class="beat craft" id="beat-craft">
+          <p class="num">01</p>
+          <p class="word">Craft</p>
+          <p class="line">Pattern, kept by hand and handed down for generations.</p>
+        </div>
+        <div class="beat intel" id="beat-intel">
+          <p class="num">02</p>
+          <p class="word">Intelligence</p>
+          <p class="line">Pattern, learned by machines from what the hands kept.</p>
+        </div>
+        <div class="beat" id="beat-outro">
+          <p class="eyebrow">From craft to intelligence</p>
+          <p class="word" style="font-style: normal">I build the bridge.</p>
+          <p class="line">AI systems end to end, and the platforms that document, preserve and explain India's crafts.</p>
+        </div>
+      </div>
+
+      <p class="cue" id="cue">Scroll</p>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <h2>Selected work</h2>
+    <p class="lede">Built for the Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform at IIT Kharagpur, and in industry.</p>
+    <div class="grid">
+      <a class="item" href="https://kalavigyan.vercel.app"><p class="kind">Research platform</p><h3>KalaVigyan</h3><p>Every Indian craft as a monograph of cited facts, and answers in thirteen languages with a source under every sentence.</p><span class="go">kalavigyan.vercel.app ↗</span></a>
+      <a class="item" href="https://carved-mountain.vercel.app"><p class="kind">3D museum</p><h3>The Carved Mountain</h3><p>A palace cut from one mountain, walked in the browser, with scanned sculpture you can turn in its own light.</p><span class="go">carved-mountain.vercel.app ↗</span></a>
+      <a class="item" href="https://clay-traditions.vercel.app/"><p class="kind">3D pavilion</p><h3>Clay Traditions</h3><p>Bankura terracotta, Molela votive plaques and Longpi black pottery, in one real-time pavilion.</p><span class="go">clay-traditions.vercel.app ↗</span></a>
+      <a class="item" href="https://hand-block-museum.vercel.app/"><p class="kind">3D museum</p><h3>Hand Block Printing</h3><p>Carved wood, natural dye and cloth: a walk through the craft of printing by hand.</p><span class="go">hand-block-museum.vercel.app ↗</span></a>
+      <a class="item" href="https://field-repository.vercel.app/"><p class="kind">Web + Android</p><h3>Field Repository</h3><p>Field documentation of artisans and their crafts, captured offline, with interviews that transcribe themselves.</p><span class="go">field-repository.vercel.app ↗</span></a>
+      <a class="item" href="https://designer-repository.vercel.app/"><p class="kind">Web + Android</p><h3>Designer Repository</h3><p>Design and prototype workshops captured stage by stage, with the workshop report written for you.</p><span class="go">designer-repository.vercel.app ↗</span></a>
+      <a class="item" href="https://immersive-episteme.vercel.app"><p class="kind">Learning study</p><h3>Immersive Episteme</h3><p>The same block-printing knowledge taught two ways, a visual course and a 3D walk, to measure which teaches better.</p><span class="go">immersive-episteme.vercel.app ↗</span></a>
+      <a class="item" href="https://aicraft.iitkgp.ac.in/"><p class="kind">Public site + CMS</p><h3>AI CoE, IIT Kharagpur</h3><p>The Centre's public presence and the CMS behind it, where this mandala first turned into the orb.</p><span class="go">aicraft.iitkgp.ac.in ↗</span></a>
+      <a class="item" href="https://github.com/ankits1802"><p class="kind">Everything else</p><h3>On GitHub</h3><p>Retrieval, agents, inference, cloud and the experiments in between.</p><span class="go">github.com/ankits1802 ↗</span></a>
+    </div>
+  </section>
+  <footer>
+    <span>Ankit Kumar · Full-time Thinker. Part-time Tinkerer.</span>
+    <span>Mandala and orb from the AI CoE site, rebuilt with three.js</span>
+  </footer>
+</main>
+
+<script type="module">
+import { createOrb } from "./orb.js";
+
+const MORPH_END = 0.62;
+const REST = { mandalaRotate: 0, mandalaScale: 0.88, ringOpacity: 0.1, coreOpacity: 0.14, glowOpacity: 0.35, glowScale: 1, orbScale: 1, orbOpacity: 1 };
+const SPRING = { stiffness: 140, damping: 30, mass: 0.4 };
+const START = 0.16;
+const params = new URLSearchParams(location.search);
+const capture = params.has("capture");
+if (capture) {
+  document.documentElement.classList.add("capture");
+  document.body.classList.add("capture");
+}
+const reduced = !capture && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const $ = (id) => document.getElementById(id);
+const ring = $("ring");
+const core = $("core");
+const glow = $("glow");
+const orbLayer = $("orb");
+const host = $("host");
+const beats = { intro: $("beat-intro"), craft: $("beat-craft"), intel: $("beat-intel"), outro: $("beat-outro") };
+
+function map(v, xs, ys) {
+  if (v <= xs[0]) return ys[0];
+  for (let i = 1; i < xs.length; i++) {
+    if (v <= xs[i]) return ys[i - 1] + ((v - xs[i - 1]) / (xs[i] - xs[i - 1])) * (ys[i] - ys[i - 1]);
+  }
+  return ys[ys.length - 1];
+}
+
+function band(v, a, b, c, d) {
+  if (v <= a || v >= d) return 0;
+  if (v < b) return (v - a) / (b - a);
+  if (v <= c) return 1;
+  return (d - v) / (d - c);
+}
+
+function apply(flow, spin = 0) {
+  const s = reduced ? REST : {
+    mandalaRotate: map(flow, [0, 1], [-90, 90]) + spin,
+    mandalaScale: map(flow, [0, 0.15, MORPH_END, 1], [1.12, 1.05, 0.46, 0.34]),
+    ringOpacity: map(flow, [0, 0.14, 0.4, 0.56], [0, 0.5, 0.16, 0]),
+    coreOpacity: map(flow, [0, 0.14, 0.5, 0.68], [0, 0.6, 0.3, 0]),
+    orbScale: map(flow, [0, 0.16, MORPH_END, 1], [0.62, 0.68, 1, 1]),
+    orbOpacity: map(flow, [0, 0.18, 0.58, 1], [0.18, 0.28, 1, 1]),
+    glowOpacity: map(flow, [0, 0.3, MORPH_END, 1], [0, 0.25, 0.85, 0.5]),
+    glowScale: map(flow, [0, MORPH_END, 1], [0.5, 1.05, 1]),
+  };
+  const mandala = `rotate(${s.mandalaRotate.toFixed(3)}deg) scale(${s.mandalaScale.toFixed(4)})`;
+  ring.style.transform = mandala;
+  core.style.transform = mandala;
+  ring.style.opacity = s.ringOpacity.toFixed(4);
+  core.style.opacity = s.coreOpacity.toFixed(4);
+  glow.style.transform = `scale(${s.glowScale.toFixed(4)})`;
+  glow.style.opacity = s.glowOpacity.toFixed(4);
+  orbLayer.style.transform = `scale(${s.orbScale.toFixed(4)})`;
+  orbLayer.style.opacity = s.orbOpacity.toFixed(4);
+}
+
+function show(el, o) {
+  el.style.opacity = o.toFixed(4);
+  el.style.transform = `translateY(${((1 - o) * 14).toFixed(2)}px)`;
+  el.style.visibility = o > 0.001 ? "visible" : "hidden";
+}
+
+function copyFor(flow) {
+  if (capture) {
+    show(beats.intro, 1);
+    show(beats.craft, 0);
+    show(beats.intel, 0);
+    show(beats.outro, 0);
+    const k = map(flow, [0.3, 0.5], [0, 1]);
+    $("pair-c").style.opacity = (1 - 0.7 * k).toFixed(3);
+    $("pair-i").style.opacity = (0.3 + 0.7 * k).toFixed(3);
+    return;
+  }
+  show(beats.intro, flow < START + 0.02 ? 1 : band(flow, -1, 0, 0.24, 0.31));
+  show(beats.craft, band(flow, 0.27, 0.33, 0.42, 0.48));
+  show(beats.intel, band(flow, 0.5, 0.57, 0.72, 0.79));
+  show(beats.outro, band(flow, 0.8, 0.88, 2, 3));
+  $("cue").style.opacity = map(flow, [START, START + 0.05], [1, 0]).toFixed(3);
+}
+
+const orb = createOrb($("orb-canvas"), { pixelRatio: capture ? Number(params.get("dpr") || 1) : Math.min(devicePixelRatio || 1, 2) });
+function sizeOrb() {
+  const w = host.clientWidth;
+  orb.resize(w, w);
+}
+sizeOrb();
+await document.fonts.ready;
+
+if (capture) {
+  const LOOP = 8.4;
+  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const progressAt = (t) => {
+    if (t < 0.6) return START;
+    if (t < 4.0) return START + (0.72 - START) * ease((t - 0.6) / 3.4);
+    if (t < 5.4) return 0.72;
+    if (t < 7.8) return 0.72 - (0.72 - START) * ease((t - 5.4) / 2.4);
+    return START;
+  };
+  window.__hero = {
+    loop: LOOP,
+    render(t) {
+      const time = ((t % LOOP) + LOOP) % LOOP;
+      const flow = progressAt(time);
+      apply(flow, (360 / 28) * (time / LOOP));
+      copyFor(flow);
+      const shaderTime = (time / LOOP) * Math.PI * 2;
+      orb.render(shaderTime, 0, Math.PI * 2);
+      return flow;
+    },
+    ready: true,
+  };
+} else {
+  const story = $("story");
+  let target = START;
+  let value = 0;
+  let velocity = 0;
+  let rotation = 0;
+  let last = performance.now();
+  const measure = () => {
+    const range = story.offsetHeight - innerHeight;
+    const s = range > 0 ? Math.min(1, Math.max(0, -story.getBoundingClientRect().top / range)) : 0;
+    target = START + s * (1 - START);
+  };
+  addEventListener("scroll", measure, { passive: true });
+  addEventListener("resize", () => {
+    sizeOrb();
+    measure();
+  });
+  measure();
+  const frame = (now) => {
+    const dt = Math.min(0.05, (now - last) / 1000);
+    last = now;
+    if (reduced) {
+      value = target;
+    } else {
+      const steps = 4;
+      const h = dt / steps;
+      for (let i = 0; i < steps; i++) {
+        const force = -SPRING.stiffness * (value - target) - SPRING.damping * velocity;
+        velocity += (force / SPRING.mass) * h;
+        value += velocity * h;
+      }
+    }
+    apply(value);
+    copyFor(value);
+    if (!reduced) rotation += dt * 0.15;
+    orb.render(reduced ? 0 : now / 1000, rotation);
+    requestAnimationFrame(frame);
+  };
+  requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>
