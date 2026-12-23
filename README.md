@@ -1,6 +1,6 @@
-<a href="https://ankits1802.github.io/ankits1802/"><img src="assets/hero.webp" width="100%" alt="Ankit Kumar. A gold mandala turns, contracts and dissolves as a violet AI orb rises through it"/></a>
+<a href="https://ankits1802.github.io/ankits1802/"><img src="assets/hero.webp" width="100%" alt="Ankit Kumar. Full-time Thinker. Part-time Tinkerer. A gold mandala turns and dissolves as a violet orb rises through it"/></a>
 
-<p align="center"><sub>Craft becoming intelligence. <a href="https://ankits1802.github.io/ankits1802/"><b>Scroll it yourself ↗</b></a></sub></p>
+<p align="center"><sub><a href="https://ankits1802.github.io/ankits1802/"><b>Scroll the live version on my site →</b></a></sub></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ankits1802/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=780&lines=Senior+AI+Engineer+%40+Skai+Lama;Researcher+%26+AI%2FML+Engineer+%C2%B7+AI+CoE%2C+IIT+Kharagpur;RAG+%C2%B7+agents+%C2%B7+inference+%C2%B7+cloud+%C2%B7+HPC+%C2%B7+electronics;From+microcontrollers+to+multi-agent+systems;From+research+idea+to+production+system" alt="Typing intro"/></a>
@@ -183,9 +183,9 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <h4><img src="assets/icons/box.svg" width="26" align="top" alt=""/>&nbsp; Three museums you walk through in the browser</h4>
 
 <p align="center">
-<a href="https://carved-mountain.vercel.app"><img src="assets/museums/carved-mountain.jpg" width="32%" alt="The Carved Mountain: a sandstone palace court with a tiered tower, domed pavilions and a waterfall"/></a>
-<a href="https://clay-traditions.vercel.app/"><img src="assets/museums/clay-traditions.jpg" width="32%" alt="Clay Traditions: earth, water, hand and fire"/></a>
-<a href="https://hand-block-museum.vercel.app/"><img src="assets/museums/hand-block-printing.jpg" width="32%" alt="Hand Block Printing: printed textiles hanging in a sunlit gallery"/></a>
+<a href="https://carved-mountain.vercel.app"><img src="assets/work/carved-mountain.webp" width="32%" alt="Inside The Carved Mountain: a sandstone court with a tiered tower and carved palace walls"/></a>
+<a href="https://clay-traditions.vercel.app/"><img src="assets/work/clay-traditions.webp" width="32%" alt="Inside Clay Traditions: a coffered dome over a lotus pool, with Bankura horses on a plinth"/></a>
+<a href="https://hand-block-museum.vercel.app/"><img src="assets/work/hand-block.webp" width="32%" alt="Inside Hand Block Printing: printed cloths hang under a skylight around a map of India"/></a>
 </p>
 
 <p><a href="https://carved-mountain.vercel.app"><b>The Carved Mountain</b></a> is a palace cut from one mountain: a hall of sixty-four pillars, a vaulted nave, a marble gallery and a stepwell with a waterfall. The sculpture is scanned, any piece turns in the light of its own room, and a printable guide and QR labels serve readers without 3D. <a href="https://clay-traditions.vercel.app/"><b>Clay Traditions</b></a> gathers Bankura terracotta, the votive plaques of Molela and Longpi black pottery in one pavilion, and <a href="https://hand-block-museum.vercel.app/"><b>Hand Block Printing</b></a> walks the craft of carved wood, natural dye and cloth. Real-time 3D, with a curators' studio behind all three.</p>
@@ -196,6 +196,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <table>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://kalavigyan.vercel.app"><img src="assets/work/kalavigyan.webp" width="760" alt="KalaVigyan: the home page with a Konark stone carving specimen and its cited steps"/></a>
 <h4><img src="assets/icons/book-open.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://kalavigyan.vercel.app">KalaVigyan</a>: India's crafts and the science behind them</h4>
 <p>A research platform where every craft on the IIT master list reads as a <b>monograph of cited facts</b>, from its process and chemistry to its place, its people and its pictures. A question in <b>any of thirteen languages</b> is answered at the depth the reader picks, with <b>a source under every sentence</b>; a sentence without one is never shown. The knowledge is built by contributors' AI agents through an <b>MCP server whose gates check every quote against its source</b>, mapped on a craft atlas, read aloud word by word, and released as open data under CC BY 4.0.</p>
 <sub><code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>MCP + OAuth 2.1</code> <code>13 languages</code> · <a href="https://github.com/craftecosystem-ui/KalaVigyan">repo</a></sub>
@@ -203,11 +204,13 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://field-repository.vercel.app/"><img src="assets/work/field-repository.webp" width="370" alt="The Field Repository Data screen: an artisan record with its files, a folder download in progress and the review status"/></a>
 <h4><img src="assets/icons/notebook-pen.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://field-repository.vercel.app/">Field Repository</a></h4>
 <p>Field documentation for artisan crafts: record artisans, products, processes, tools and workshops, and run <b>structured interviews that transcribe themselves</b>, all captured <b>offline, in the field</b>. <b>Ask the archive</b> puts one question to many recordings and answers with checked citations, and thematic coding, field-visit reports and usage analytics turn the recordings into research.</p>
 <sub><code>Kotlin</code> <code>Jetpack Compose</code> <code>FastAPI</code> <code>Next.js</code> <code>Speech-to-text</code> · <a href="https://github.com/craftecosystem-ui/documentation-portal">repo</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://designer-repository.vercel.app/"><img src="assets/work/designer-repository.webp" width="370" alt="The Designer Repository report dialog: choose sheets, answer language and rows, then export the workshop to Excel"/></a>
 <h4><img src="assets/icons/pen-tool.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://designer-repository.vercel.app/">Designer Repository</a></h4>
 <p>API-first, full-stack app for craft and textile designers running design and prototype workshops. It captures every stage on phone or browser, then <b>writes the workshop report</b> (prose, tables, photographs) as <code>.docx</code> or PDF. It shares the archive questions, coding and analytics of the Field Repository and <b>links an artisan across both portals</b> with their consent.</p>
 <sub><code>Kotlin</code> <code>Android</code> <code>FastAPI</code> <code>Next.js</code> <code>Document generation</code> · <a href="https://github.com/craftecosystem-ui/designer-portal">repo</a></sub>
@@ -215,11 +218,13 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://aicraft.iitkgp.ac.in/"><img src="assets/work/aicoe.webp" width="370" alt="The AI CoE site: the mandala has become a glowing orb above the line When craft meets intelligence"/></a>
 <h4><img src="assets/icons/globe.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://aicraft.iitkgp.ac.in/">AI CoE public platform + CMS</a></h4>
 <p>The Centre's public digital presence and the invisible CMS behind it, shipped as one application on the institute's domain. Its story chapter turns a <b>28-fold mandala into a voice-reactive AI orb</b> as the reader scrolls: the piece at the top of this page.</p>
 <sub><code>Next.js</code> <code>TypeScript</code> <code>Headless CMS</code> <code>WebGL</code> · <a href="https://github.com/craftecosystem-ui/cxa-cms">repo</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://immersive-episteme.vercel.app"><img src="assets/work/immersive-episteme.webp" width="370" alt="Twelve objects modelled for the Immersive Episteme 3D yard: dye pots, baskets, printing tables, a block chest and a wash tray"/></a>
 <h4><img src="assets/icons/flask-conical.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://immersive-episteme.vercel.app">Immersive Episteme</a></h4>
 <p><b>Does a walk through 3D teach a craft better than a visual course?</b> Each participant learns one hand-block-printing tradition through one of two doors, drawn from the same cited stage templates under the same time limit. One knowledge model, study engine, telemetry pipeline and research console sit behind both.</p>
 <sub><code>Next.js 16</code> <code>PostgreSQL</code> <code>Three.js</code> <code>Learning analytics</code> · <a href="https://github.com/craftecosystem-ui/immersive-episteme">repo</a></sub>
@@ -227,6 +232,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/craftecosystem-ui/image-generation-gateway"><img src="assets/work/gateway-kangra-shepherd.webp" width="181" alt="A shepherd painted in the Kangra style"/></a> <a href="https://github.com/craftecosystem-ui/image-generation-gateway"><img src="assets/work/gateway-mughal-hunt.webp" width="181" alt="A hunt painted in the Mughal style"/></a>
 <h4><img src="assets/icons/palette.svg" width="26" align="top" alt=""/>&nbsp; Indian Painting Gateway</h4>
 <p>An HTTP API that paints any prompt in the <b>Kangra</b> or <b>Mughal</b> miniature style. It serves the two FLUX.1-dev LoRAs from <a href="https://github.com/abhilashab4/Indian-painting-generator">Indian-painting-generator</a> on fal.ai, behind API Gateway and Lambda in Mumbai, with a daily image cap counted in DynamoDB.</p>
 <sub><code>Python</code> <code>AWS Lambda</code> <code>API Gateway</code> <code>DynamoDB</code> <code>FLUX.1-dev</code> · <a href="https://github.com/craftecosystem-ui/image-generation-gateway">repo</a></sub>
@@ -239,14 +245,16 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://behavioural-games.vercel.app"><img src="assets/work/behavioural-games.webp" width="370" alt="A Behavioural Games planning task at the village fair: rebuild the stack of painted pots shown on the board"/></a>
 <h4><img src="assets/icons/gamepad-2.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://behavioural-games.vercel.app">Behavioural Games</a></h4>
 <p>Research-grade behavioural assessment for <b>public kiosks in India</b>: touch-first, voice-optional games at a golden-hour village fair. Gameplay becomes candidate indicators for 17 constructs, which are validated against a standard psychometric battery before anything is reported.</p>
 <sub><code>TypeScript</code> <code>Multilingual voice + touch</code> <code>Psychometrics</code> · <a href="https://github.com/craftecosystem-ui/behavioural-games">repo</a></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://anandak-assessment.vercel.app"><img src="assets/work/anandak.webp" width="370" alt="Anandak Assessment: choose English or Hindi to begin"/></a>
 <h4><img src="assets/icons/flower-2.svg" width="26" align="top" alt=""/>&nbsp; Anandak Suite: IIT Kharagpur × MP Rajya Anand Sansthan</h4>
 <p>A joint programme with the Government of Madhya Pradesh: a <b>bilingual (English/Hindi) multi-parameter psychometric assessment platform</b>, its analytics dashboard, and certificate issuance for Anandaks.</p>
-<sub><code>Next.js 15</code> <code>React</code> <code>TypeScript</code> <code>Supabase Postgres</code> · <a href="https://anandak-assessment.vercel.app">assessment</a> · <a href="https://anandak-dashboard.vercel.app">dashboard</a> · <a href="https://anandak-certificate.vercel.app">certificates</a> · <a href="https://anandak-certificate-downloader.vercel.app">downloader</a></sub>
+<sub><code>Next.js 15</code> <code>React</code> <code>TypeScript</code> <code>Supabase Postgres</code> · <a href="https://anandak-assessment.vercel.app">assessment</a> · <a href="https://anandak-certificate.vercel.app">certificates</a> · <a href="https://anandak-certificate-downloader.vercel.app">downloader</a></sub>
 </td>
 </tr>
 </table>
@@ -286,6 +294,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <p>Record or dictate a visit, and the AI drafts the note (SOAP, H&P, telehealth, addendum). Clinicians review CPT/CDI codes and finalise straight to the EHR. A Next.js 16 front end runs on FastAPI microservices (a gateway plus 10 services and a worker) with PostgreSQL and SQS/SNS, and a single-command local stack.</p>
 </td>
 <td width="50%" valign="top">
+<a href="https://www.bodhaai.co"><img src="assets/work/bodha.webp" width="370" alt="Bodha Assure on a sample note: a visit billed one level too high, with the evidence highlighted"/></a>
 <h4><img src="assets/icons/shield-check.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://www.bodhaai.co">Bodha Assure</a>: clinical coding review</h4>
 <p>Reads each visit note, checks the billed codes (E/M with modifiers, add-ons, ICD-10-CM) against the documentation, and routes it: ready to approve, needs a coder, ask the provider, or compliance. Approved claims leave as claim lines or <b>X12 837P</b> files for the practice's clearinghouse. One structured model call per note, on Vertex AI where PHI is involved.</p>
 <sub><code>Next.js</code> <code>FastAPI</code> <code>Postgres</code> <code>OpenTofu</code> <code>AWS</code> · <a href="https://github.com/ankits1802/bodha-coder">repo</a></sub>
@@ -341,6 +350,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <sub><code>TypeScript</code> <code>Multi-tenant</code> <code>WhatsApp API</code></sub>
 </td>
 <td width="50%" valign="top">
+<a href="https://ankits1802-autosql.vercel.app/"><img src="assets/work/autosql.webp" width="370" alt="AutoSQL: the SQL editor with its sample query and module sidebar"/></a>
 <h4><img src="assets/icons/terminal.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://ankits1802-autosql.vercel.app/">AutoSQL</a></h4>
 <p>An interactive SQL IDE with <b>NL→SQL</b>, debugging, visualisation and performance analysis.</p>
 <sub><code>TypeScript</code> <code>NL2SQL</code> · <a href="https://github.com/ankits1802/AutoSQL">repo</a></sub>
@@ -383,8 +393,9 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 
 ## <img src="assets/icons/scroll-text.svg" width="34" align="top" alt=""/>&nbsp; Publications
 
-- **Ragamala Paintings through the Lens of Artificial Intelligence: Retracing Aural-Textual-Visual Intermediality**
-- **Hallucination Mitigation in Large Language Models** (research paper)
+- **Empowering Artisans Through Technology: Knowledge, Cultural Continuity, and the Future of Indian Craft**, with Saurav Kumar. *Muse India*, November 2026
+- **Ragamala Paintings through the Lens of Artificial Intelligence: Retracing Aural-Textual-Visual Intermediality**. *17th International Symposium on Computer Music Multidisciplinary Research (CMMR 2025)*, University College London, November 2025
+- **Hallucination Mitigation in Large Language Models**: benchmarking, refinement and retrieval for fewer hallucinations (in preparation)
 
 <sub>Full record on <a href="https://orcid.org/0009-0009-1282-0309">ORCID 0009-0009-1282-0309</a>.</sub>
 
@@ -452,15 +463,18 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <tr>
 <td width="50%" valign="top">
 <img src="assets/icons/medal.svg" width="22" align="top" alt=""/>&nbsp; <b>Double Gold Medallist</b>: State Board of Technical Education, Bihar (2022)<br/><br/>
-<img src="assets/icons/award.svg" width="22" align="top" alt=""/>&nbsp; <b>Departmental Rank 1</b><br/><br/>
-<img src="assets/icons/book.svg" width="22" align="top" alt=""/>&nbsp; <b>NPTEL Topper</b><br/><br/>
+<img src="assets/icons/award.svg" width="22" align="top" alt=""/>&nbsp; <b>Departmental Rank 1</b>: Bihar Engineering University (2025)<br/><br/>
+<img src="assets/icons/book.svg" width="22" align="top" alt=""/>&nbsp; <b>NPTEL Topper</b>: the route to research at IIT Kharagpur (2024)<br/><br/>
 <img src="assets/icons/flask-conical.svg" width="22" align="top" alt=""/>&nbsp; <b>Amazon ML Summer School</b>: sub-0.3% selection rate<br/><br/>
-<img src="assets/icons/swords.svg" width="22" align="top" alt=""/>&nbsp; <b>Elite LeetCoder</b>
+<img src="assets/icons/swords.svg" width="22" align="top" alt=""/>&nbsp; <b>Elite LeetCoder</b>: 2,100+ problems, all-time rank under 1,500 of 50M+
 </td>
 <td width="50%" valign="top">
-<img src="assets/icons/cloud.svg" width="22" align="top" alt=""/>&nbsp; <b>AWS Certified Machine Learning – Specialty</b><br/><br/>
-<img src="assets/icons/chart-column.svg" width="22" align="top" alt=""/>&nbsp; <b>Google Data Analytics Specialization</b><br/><br/>
-<img src="assets/icons/code.svg" width="22" align="top" alt=""/>&nbsp; <b>PCAP: Programming Essentials in Python</b><br/><br/>
+<img src="assets/icons/cloud.svg" width="22" align="top" alt=""/>&nbsp; <b>Google Cloud Professional Machine Learning Engineer</b> (2026)<br/><br/>
+<img src="assets/icons/cloud.svg" width="22" align="top" alt=""/>&nbsp; <b>AWS Certified Machine Learning – Specialty</b> (2026)<br/><br/>
+<img src="assets/icons/cloud.svg" width="22" align="top" alt=""/>&nbsp; <b>AWS Certified Machine Learning Engineer – Associate</b> (2026)<br/><br/>
+<img src="assets/icons/cloud.svg" width="22" align="top" alt=""/>&nbsp; <b>AWS Certified AI Practitioner</b> (2026)<br/><br/>
+<img src="assets/icons/network.svg" width="22" align="top" alt=""/>&nbsp; <b>Cisco CCNA</b>: Networks, Switching &amp; Routing, Enterprise Networking (2024)<br/><br/>
+<img src="assets/icons/chart-column.svg" width="22" align="top" alt=""/>&nbsp; <b>Google Data Analytics Specialization</b> · <b>PCAP: Programming Essentials in Python</b><br/><br/>
 <img src="assets/icons/badge-check.svg" width="22" align="top" alt=""/>&nbsp; <b>Salesforce Superbadges</b>: Apex Specialist · Process Automation · Developer Super Set<br/><br/>
 <img src="assets/icons/languages.svg" width="22" align="top" alt=""/>&nbsp; English · Hindi · Spanish · French · German
 </td>

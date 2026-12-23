@@ -3,339 +3,459 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ankit Kumar · From craft to intelligence</title>
-<meta name="description" content="Ankit Kumar builds AI systems end to end, and the digital platforms that document and explain India's crafts at IIT Kharagpur.">
-<meta name="theme-color" content="#060914">
+<title>Ankit Kumar · Full-time Thinker. Part-time Tinkerer.</title>
+<meta name="description" content="Ankit Kumar is a Senior AI Engineer at Skai Lama and a Researcher & AI/ML Engineer at the AI CoE, IIT Kharagpur. Agents, retrieval, real-time voice, 3D museums and research platforms for India's crafts.">
+<meta name="theme-color" content="#05070f">
+<meta property="og:title" content="Ankit Kumar · Full-time Thinker. Part-time Tinkerer.">
+<meta property="og:description" content="AI systems end to end: agents, retrieval and real-time voice in production, and research platforms, 3D museums and field apps for India's crafts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ankits1802.github.io/ankits1802/">
+<meta property="og:image" content="https://ankits1802.github.io/ankits1802/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="Ankit Kumar · Writing" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 <script type="importmap">
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js" } }
 </script>
-<style>
-  :root {
-    --bg: #060914;
-    --ink: #eef2f8;
-    --muted: #94a3b8;
-    --faint: rgba(148, 163, 184, 0.55);
-    --gold: oklch(0.85 0.11 86);
-    --violet: oklch(0.72 0.17 305);
-    --line: rgba(148, 163, 184, 0.14);
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-  body { min-height: 100%; background:
-    radial-gradient(80% 60% at 70% 30%, rgba(76, 29, 149, 0.16), transparent 70%),
-    radial-gradient(60% 50% at 20% 90%, rgba(161, 98, 7, 0.08), transparent 70%),
-    var(--bg); }
-  a { color: inherit; }
-
-  .top { position: fixed; inset: 0 0 auto 0; z-index: 5; display: flex; justify-content: space-between; align-items: center; padding: 22px clamp(20px, 5vw, 64px); font: 500 12px/1 "JetBrains Mono", monospace; letter-spacing: 0.16em; text-transform: uppercase; }
-  .top .mark { color: var(--ink); text-decoration: none; }
-  .top nav { display: flex; gap: clamp(14px, 2.4vw, 28px); }
-  .top nav a { color: var(--muted); text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 3px; transition: color .2s, border-color .2s; }
-  .top nav a:hover, .top nav a:focus-visible { color: var(--ink); border-color: var(--gold); outline: none; }
-
-  .story { position: relative; height: 330vh; }
-  .sticky { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; padding: 0 clamp(20px, 6vw, 96px); }
-  .stage-wrap { grid-column: 2; grid-row: 1; display: grid; place-items: center; }
-  .host { position: relative; width: min(46vmin, 400px); aspect-ratio: 1; }
-  .layer { position: absolute; pointer-events: none; will-change: transform, opacity; }
-  .mandala { inset: -36%; visibility: hidden; -webkit-mask: url(mandala.svg) center / contain no-repeat; mask: url(mandala.svg) center / contain no-repeat; }
-  @supports (mask-size: contain) or (-webkit-mask-size: contain) { .mandala { visibility: visible; } }
-  .ring { background: radial-gradient(closest-side, transparent 42%, oklch(0.85 0.11 86 / 0.8) 56%, oklch(0.78 0.135 84 / 0.62) 100%); }
-  .core { background: radial-gradient(closest-side, oklch(0.9 0.08 88 / 0.92) 28%, oklch(0.85 0.11 86 / 0.85) 44%, transparent 58%); }
-  .glow { inset: -12%; border-radius: 50%; background: radial-gradient(closest-side, oklch(0.56 0.205 305 / 0.5), oklch(0.47 0.198 305 / 0.2) 55%, transparent 78%); }
-  .orb { inset: 0; }
-  .disc { position: absolute; inset: 16px; border-radius: 50%; opacity: 0.8; background: radial-gradient(closest-side, oklch(0.56 0.205 305 / 0.5), oklch(0.4 0.18 305 / 0.25) 55%, transparent 72%); }
-  .orb canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-
-  .copy { grid-column: 1; grid-row: 1; position: relative; height: 340px; }
-  .beat { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; will-change: opacity, transform; }
-  .eyebrow { font: 500 12px/1 "JetBrains Mono", monospace; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); }
-  h1 { font: 400 clamp(60px, 8.4vw, 118px)/0.92 "Instrument Serif", Georgia, serif; letter-spacing: -0.012em; margin-top: 18px;
-    background: linear-gradient(100deg, #fbf7ee 0%, #f3e3b6 45%, #d8c4ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .roles { margin-top: 18px; font: 400 16px/1.65 Inter, sans-serif; color: var(--muted); }
-  .roles b { color: var(--ink); font-weight: 500; }
-  .num { font: 500 13px/1 "JetBrains Mono", monospace; letter-spacing: 0.2em; color: var(--accent); }
-  .word { font: italic 400 clamp(64px, 9vw, 128px)/0.95 "Instrument Serif", serif; margin-top: 10px; color: var(--ink); }
-  .line { margin-top: 18px; max-width: 30ch; font: 400 18px/1.55 Inter, sans-serif; color: var(--muted); }
-  .craft { --accent: var(--gold); }
-  .intel { --accent: var(--violet); }
-  .cue { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); font: 500 11px/1 "JetBrains Mono", monospace; letter-spacing: 0.3em; text-transform: uppercase; color: var(--faint); display: flex; flex-direction: column; align-items: center; gap: 12px; }
-  .cue::after { content: ""; width: 1px; height: 38px; background: linear-gradient(var(--faint), transparent); animation: drip 2.2s ease-in-out infinite; transform-origin: top; }
-  @keyframes drip { 0% { transform: scaleY(0); } 60% { transform: scaleY(1); opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
-
-  .work { position: relative; padding: 18vh clamp(20px, 6vw, 96px) 12vh; max-width: 1240px; margin: 0 auto; }
-  .work h2 { font: 400 clamp(40px, 5vw, 64px)/1 "Instrument Serif", serif; }
-  .work .lede { margin-top: 14px; color: var(--muted); max-width: 56ch; line-height: 1.65; }
-  .grid { margin-top: 48px; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-  .item { display: block; padding: 26px 24px 28px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-decoration: none; transition: background .25s; }
-  .item:hover, .item:focus-visible { background: rgba(148, 163, 184, 0.05); outline: none; }
-  .item .kind { font: 500 11px/1 "JetBrains Mono", monospace; letter-spacing: 0.2em; text-transform: uppercase; color: var(--faint); }
-  .item h3 { margin-top: 14px; font: 400 28px/1.1 "Instrument Serif", serif; }
-  .item p { margin-top: 10px; color: var(--muted); font-size: 14.5px; line-height: 1.6; }
-  .item .go { margin-top: 16px; display: inline-block; font: 500 12px/1 "JetBrains Mono", monospace; color: var(--gold); letter-spacing: 0.08em; }
-  footer { padding: 0 clamp(20px, 6vw, 96px) 56px; max-width: 1240px; margin: 0 auto; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--faint); font: 400 12px/1.6 "JetBrains Mono", monospace; }
-
-  @media (max-width: 820px) {
-    .sticky { grid-template-columns: 1fr; grid-template-rows: 1fr auto; padding-top: 72px; padding-bottom: 72px; }
-    .stage-wrap { grid-column: 1; grid-row: 1; }
-    .host { width: min(56vw, 300px); }
-    .copy { grid-column: 1; grid-row: 2; height: 230px; }
-    .beat { justify-content: flex-start; }
-    h1 { font-size: 64px; }
-    .word { font-size: 64px; }
-    .line { font-size: 16px; }
-  }
-
-  html.capture, body.capture { background: transparent; }
-  body.capture .top, body.capture .cue, body.capture .work, body.capture footer, body.capture .story > .spacer { display: none; }
-  body.capture .story { height: auto; }
-  body.capture .sticky { position: relative; width: 1200px; height: 430px; border-radius: 24px; padding: 0 56px 0 64px; grid-template-columns: 560px 1fr;
-    background: radial-gradient(70% 90% at 76% 50%, rgba(76, 29, 149, 0.24), transparent 70%), radial-gradient(50% 70% at 0% 100%, rgba(161, 98, 7, 0.1), transparent 70%), var(--bg);
-    box-shadow: inset 0 0 0 1px rgba(148, 163, 184, 0.14); }
-  body.capture .host { width: 250px; }
-  body.capture .copy { height: 330px; }
-  body.capture h1 { font-size: 96px; }
-  body.capture .roles { font-size: 15.5px; }
-  .pair { margin-top: 28px; display: flex; align-items: baseline; gap: 14px; font: italic 400 34px/1 "Instrument Serif", serif; }
-  .pair .arrow { font: 300 26px/1 Inter, sans-serif; color: var(--faint); font-style: normal; transform: translateY(-3px); }
-  .pair .c { color: var(--gold); }
-  .pair .i { color: var(--violet); }
-  body:not(.capture) .pair { display: none; }
-</style>
 </head>
 <body>
-<header class="top">
-  <a class="mark" href="https://github.com/ankits1802">ankits1802</a>
-  <nav>
-    <a href="https://github.com/ankits1802">GitHub</a>
-    <a href="https://www.linkedin.com/in/ankits1802/">LinkedIn</a>
-    <a href="mailto:ankits1802@gmail.com">Email</a>
-  </nav>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="mark" href="#">Ankit Kumar</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a class="wide" href="#experience">Experience</a>
+      <a class="wide" href="#research">Research</a>
+      <a href="#writing" id="nav-writing" hidden>Writing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-  <section class="story" id="story">
+  <section class="story" id="story" aria-label="Introduction">
     <div class="sticky">
-      <div class="stage-wrap">
-        <div class="host" id="host">
-          <div class="layer mandala ring" id="ring" aria-hidden="true"></div>
-          <div class="layer mandala core" id="core" aria-hidden="true"></div>
-          <div class="layer glow" id="glow" aria-hidden="true"></div>
-          <div class="layer orb" id="orb" aria-hidden="true">
-            <div class="disc"></div>
-            <canvas id="orb-canvas"></canvas>
+      <div class="wrap">
+        <div class="stage">
+          <div class="host" id="host">
+            <div class="layer mandala ring" id="ring" aria-hidden="true"></div>
+            <div class="layer mandala core" id="core" aria-hidden="true"></div>
+            <div class="layer glow" id="glow" aria-hidden="true"></div>
+            <div class="layer orb" id="orb" aria-hidden="true">
+              <div class="disc"></div>
+              <canvas id="orb-canvas"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="copy">
+          <div class="beat" id="beat-intro">
+            <p class="kicker">AI systems · Research · Bengaluru</p>
+            <h1 class="hero-name">Ankit Kumar</h1>
+            <p class="motto">Full-time Thinker. Part-time Tinkerer.</p>
+            <p class="roles"><b>Senior AI Engineer</b>, Skai Lama<br><b>Researcher &amp; AI/ML Engineer</b>, AI CoE · IIT Kharagpur</p>
+            <div class="row hero-cta">
+              <a class="btn primary" href="#work">See the work <span class="arr">→</span></a>
+              <a class="btn quiet" href="#contact">Get in touch</a>
+            </div>
+          </div>
+          <div class="beat" id="beat-build">
+            <p class="kicker">What I build</p>
+            <p class="statement">AI systems,<br><i>end to end.</i></p>
+            <p class="statement-line">Agents, retrieval and real-time voice in production at Skai Lama. Research platforms, 3D museums and field apps for India's crafts at IIT Kharagpur.</p>
           </div>
         </div>
       </div>
-
-      <div class="copy">
-        <div class="beat" id="beat-intro">
-          <p class="eyebrow">AI systems · Research · Craft</p>
-          <h1>Ankit Kumar</h1>
-          <p class="roles"><b>Senior AI Engineer</b>, Skai Lama<br><b>Researcher &amp; AI/ML Engineer</b>, AI CoE · IIT Kharagpur</p>
-          <p class="pair" id="pair"><span class="c" id="pair-c">Craft</span><span class="arrow">→</span><span class="i" id="pair-i">Intelligence</span></p>
-        </div>
-        <div class="beat craft" id="beat-craft">
-          <p class="num">01</p>
-          <p class="word">Craft</p>
-          <p class="line">Pattern, kept by hand and handed down for generations.</p>
-        </div>
-        <div class="beat intel" id="beat-intel">
-          <p class="num">02</p>
-          <p class="word">Intelligence</p>
-          <p class="line">Pattern, learned by machines from what the hands kept.</p>
-        </div>
-        <div class="beat" id="beat-outro">
-          <p class="eyebrow">From craft to intelligence</p>
-          <p class="word" style="font-style: normal">I build the bridge.</p>
-          <p class="line">AI systems end to end, and the platforms that document, preserve and explain India's crafts.</p>
-        </div>
-      </div>
-
       <p class="cue" id="cue">Scroll</p>
     </div>
   </section>
 
-  <section class="work" id="work">
-    <h2>Selected work</h2>
-    <p class="lede">Built for the Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform at IIT Kharagpur, and in industry.</p>
-    <div class="grid">
-      <a class="item" href="https://kalavigyan.vercel.app"><p class="kind">Research platform</p><h3>KalaVigyan</h3><p>Every Indian craft as a monograph of cited facts, and answers in thirteen languages with a source under every sentence.</p><span class="go">Visit ↗</span></a>
-      <a class="item" href="https://carved-mountain.vercel.app"><p class="kind">3D museum</p><h3>The Carved Mountain</h3><p>A palace cut from one mountain, walked in the browser, with scanned sculpture you can turn in its own light.</p><span class="go">Visit ↗</span></a>
-      <a class="item" href="https://clay-traditions.vercel.app/"><p class="kind">3D pavilion</p><h3>Clay Traditions</h3><p>Bankura terracotta, Molela votive plaques and Longpi black pottery, in one real-time pavilion.</p><span class="go">Visit ↗</span></a>
-      <a class="item" href="https://hand-block-museum.vercel.app/"><p class="kind">3D museum</p><h3>Hand Block Printing</h3><p>Carved wood, natural dye and cloth: a walk through the craft of printing by hand.</p><span class="go">Visit ↗</span></a>
-      <a class="item" href="https://field-repository.vercel.app/"><p class="kind">Web + Android</p><h3>Field Repository</h3><p>Field documentation of artisans and their crafts, captured offline, with interviews that transcribe themselves.</p><span class="go">Visit ↗</span></a>
-      <a class="item" href="https://designer-repository.vercel.app/"><p class="kind">Web + Android</p><h3>Designer Repository</h3><p>Design and prototype workshops captured stage by stage, with the workshop report written for you.</p><span class="go">Visit ↗</span></a>
-      <a class="item" href="https://immersive-episteme.vercel.app"><p class="kind">Learning study</p><h3>Immersive Episteme</h3><p>The same block-printing knowledge taught two ways, a visual course and a 3D walk, to measure which teaches better.</p><span class="go">Visit ↗</span></a>
-      <a class="item" href="https://aicraft.iitkgp.ac.in/"><p class="kind">Public site + CMS</p><h3>AI CoE, IIT Kharagpur</h3><p>The Centre's public presence and the CMS behind it, where this mandala first turned into the orb.</p><span class="go">Visit ↗</span></a>
-      <a class="item" href="https://github.com/ankits1802"><p class="kind">Everything else</p><h3>On GitHub</h3><p>Retrieval, agents, inference, cloud and the experiments in between.</p><span class="go">Visit ↗</span></a>
+  <section class="figures" aria-label="At a glance">
+    <div class="wrap">
+      <div class="figure reveal"><b>2,100+</b><span>problems solved on LeetCode, with an all-time rank under 1,500 of 50M+ users</span></div>
+      <div class="figure reveal"><b>&lt;0.3%</b><span>selection rate of the Amazon ML Summer School, 2024</span></div>
+      <div class="figure reveal"><b>4</b><span>cloud machine-learning certifications from Google Cloud and AWS</span></div>
+      <div class="figure reveal"><b>Rank 1</b><span>in the department at university, and a double gold medal across the state</span></div>
     </div>
   </section>
-  <footer>
-    <span>Ankit Kumar · Full-time Thinker. Part-time Tinkerer.</span>
-    <span>Mandala and orb from the AI CoE site, rebuilt with three.js</span>
-  </footer>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <div>
+          <p class="kicker"><span>01</span> Work</p>
+          <h2>Selected work</h2>
+        </div>
+        <p class="lede">Most of it is built for the Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform at IIT Kharagpur, where India's handicrafts are documented, studied and shown. The rest ships in industry or in the open.</p>
+      </header>
+
+      <article class="feature reveal">
+        <a class="shot" href="https://kalavigyan.vercel.app" aria-label="Open KalaVigyan">
+          <div class="frame"><div class="bar"><i></i><i></i><i></i><span>kalavigyan.vercel.app</span></div><img src="img/work/kalavigyan.webp" alt="KalaVigyan, a craft read as a cited monograph" width="1600" height="900" loading="lazy"></div>
+        </a>
+        <div class="meta">
+          <p class="kind">Research platform · IIT Kharagpur</p>
+          <h3><a href="https://kalavigyan.vercel.app">KalaVigyan</a></h3>
+          <p>India's crafts and the science behind them. Every craft reads as a <b>monograph of cited facts</b>, from process and chemistry to place, people and pictures. Ask in <b>any of thirteen languages</b> and every sentence of the answer carries its source.</p>
+          <p>Contributors' agents build the knowledge through an <b>MCP server whose gates check every quote</b> against its source. It is mapped on a craft atlas and released as open data under CC BY 4.0.</p>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Python</li><li>MCP + OAuth 2.1</li><li>13 languages</li></ul>
+          <div class="links"><a class="link" href="https://kalavigyan.vercel.app">Open KalaVigyan →</a><a class="link" href="https://github.com/craftecosystem-ui/KalaVigyan">Code</a></div>
+        </div>
+      </article>
+
+      <article class="trio reveal">
+        <div class="meta">
+          <div>
+            <p class="kind">Real-time 3D · IIT Kharagpur</p>
+            <h3>Three museums you walk through in the browser</h3>
+          </div>
+          <p>Built in Three.js and React Three Fiber with a curators' studio behind them. No install and no headset: a link opens the building.</p>
+        </div>
+        <div class="trio-grid">
+          <figure>
+            <a class="shot" href="https://carved-mountain.vercel.app"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>carved-mountain.vercel.app</span></div><img src="img/work/carved-mountain.webp" alt="Inside The Carved Mountain" width="1600" height="900" loading="lazy"></div></a>
+            <figcaption><b>The Carved Mountain</b><span>A palace cut from one mountain: a hall of sixty-four pillars, a vaulted nave, a marble gallery and a stepwell with a waterfall. The sculpture is scanned, and every piece turns in the light of its own room.</span><a class="link" href="https://carved-mountain.vercel.app">Walk in →</a></figcaption>
+          </figure>
+          <figure>
+            <a class="shot" href="https://clay-traditions.vercel.app/"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>clay-traditions.vercel.app</span></div><img src="img/work/clay-traditions.webp" alt="Inside the Clay Traditions pavilion" width="1600" height="900" loading="lazy"></div></a>
+            <figcaption><b>Clay Traditions</b><span>Bankura terracotta, the votive plaques of Molela and Longpi black pottery, in one pavilion built from architectural drawings, with a guided tour and a kiln film.</span><a class="link" href="https://clay-traditions.vercel.app/">Walk in →</a></figcaption>
+          </figure>
+          <figure>
+            <a class="shot" href="https://hand-block-museum.vercel.app/"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>hand-block-museum.vercel.app</span></div><img src="img/work/hand-block.webp" alt="Inside the Hand Block Printing museum" width="1600" height="900" loading="lazy"></div></a>
+            <figcaption><b>Hand Block Printing</b><span>Carved wood, natural dye and cloth. Zoom to the thread, turn a block in 3D, print your own cloth and hang it on the wall.</span><a class="link" href="https://hand-block-museum.vercel.app/">Walk in →</a></figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <div class="cards">
+        <article class="card reveal">
+          <a class="shot" href="https://aicraft.iitkgp.ac.in/"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>aicraft.iitkgp.ac.in</span></div><img src="img/work/aicoe.webp" alt="The AI CoE public site" width="1600" height="900" loading="lazy"></div></a>
+          <div class="meta">
+            <p class="kind">Public site + CMS · IIT Kharagpur</p>
+            <h3><a href="https://aicraft.iitkgp.ac.in/">AI CoE platform</a></h3>
+            <p>The Centre's public site and the invisible CMS behind it, shipped as one application on the institute's domain. Its story chapter turns a <b>28-fold mandala into a voice-reactive orb</b> as you scroll: the piece at the top of this page.</p>
+            <ul class="tags"><li>Next.js</li><li>Headless CMS</li><li>WebGL</li></ul>
+            <div class="links"><a class="link" href="https://aicraft.iitkgp.ac.in/">Visit →</a><a class="link" href="https://github.com/craftecosystem-ui/cxa-cms">Code</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="shot" href="https://immersive-episteme.vercel.app"><figure class="media panel art"><img src="img/work/immersive-episteme.webp" alt="Twelve objects modelled for the 3D yard: dye pots, baskets of madder and myrobalan, printing tables, a block chest and a wash tray" width="1600" height="900" loading="lazy"><figcaption>Objects modelled for the 3D yard</figcaption></figure></a>
+          <div class="meta">
+            <p class="kind">Learning study · IIT Kharagpur</p>
+            <h3><a href="https://immersive-episteme.vercel.app">Immersive Episteme</a></h3>
+            <p><b>Does a walk through 3D teach a craft better than a visual course?</b> Each participant learns one hand-block-printing tradition through one of two doors, drawn from the same cited stage templates under the same time limit.</p>
+            <ul class="tags"><li>Next.js 16</li><li>PostgreSQL</li><li>Three.js</li><li>Learning analytics</li></ul>
+            <div class="links"><a class="link" href="https://immersive-episteme.vercel.app">Visit →</a><a class="link" href="https://github.com/craftecosystem-ui/immersive-episteme">Code</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="shot" href="https://field-repository.vercel.app/"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>field-repository.vercel.app</span></div><img src="img/work/field-repository.webp" alt="The Field Repository Data screen: an artisan record with its files, a folder download in progress and the review status" width="1600" height="900" loading="lazy"></div></a>
+          <div class="meta">
+            <p class="kind">Web + Android · IIT Kharagpur</p>
+            <h3><a href="https://field-repository.vercel.app/">Field Repository</a></h3>
+            <p>Field documentation for artisan crafts, captured <b>offline, in the field</b>: artisans, products, processes, tools and workshops, and structured interviews that transcribe themselves. <b>Ask the archive</b> answers one question across many recordings with checked citations.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>FastAPI</li><li>Next.js</li></ul>
+            <div class="links"><a class="link" href="https://field-repository.vercel.app/">Visit →</a><a class="link" href="https://github.com/craftecosystem-ui/documentation-portal">Code</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="shot" href="https://designer-repository.vercel.app/"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>designer-repository.vercel.app</span></div><img src="img/work/designer-repository.webp" alt="The Designer Repository report dialog: choose sheets, answer language and rows, then export the workshop to Excel" width="1600" height="900" loading="lazy"></div></a>
+          <div class="meta">
+            <p class="kind">Web + Android · IIT Kharagpur</p>
+            <h3><a href="https://designer-repository.vercel.app/">Designer Repository</a></h3>
+            <p>Design and prototype workshops captured stage by stage on phone or browser. It <b>writes the workshop report</b> in prose, tables and photographs, and links an artisan across both portals with their consent.</p>
+            <ul class="tags"><li>Kotlin</li><li>Android</li><li>FastAPI</li><li>Document generation</li></ul>
+            <div class="links"><a class="link" href="https://designer-repository.vercel.app/">Visit →</a><a class="link" href="https://github.com/craftecosystem-ui/designer-portal">Code</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="shot" href="https://www.bodhaai.co"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>bodhaai.co</span></div><img src="img/work/bodha.webp" alt="Bodha Assure" width="1600" height="900" loading="lazy"></div></a>
+          <div class="meta">
+            <p class="kind">Healthcare product</p>
+            <h3><a href="https://www.bodhaai.co">Bodha Assure</a></h3>
+            <p>Clinical coding review. It reads each visit note, checks the billed codes against the documentation and routes the claim: ready to approve, needs a coder, ask the provider, or compliance. Approved claims leave as <b>X12 837P</b> files.</p>
+            <ul class="tags"><li>Next.js</li><li>FastAPI</li><li>Postgres</li><li>OpenTofu</li><li>AWS</li></ul>
+            <div class="links"><a class="link" href="https://www.bodhaai.co">Visit →</a><a class="link" href="https://github.com/ankits1802/bodha-coder">Code</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="shot" href="https://behavioural-games.vercel.app"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>behavioural-games.vercel.app</span></div><img src="img/work/behavioural-games.webp" alt="A planning game at the village fair: rebuild the stack of painted pots shown on the board" width="1600" height="900" loading="lazy"></div></a>
+          <div class="meta">
+            <p class="kind">Kiosk research · IIT Kharagpur</p>
+            <h3><a href="https://behavioural-games.vercel.app">Behavioural Games</a></h3>
+            <p>Touch-first, voice-optional games for <b>public kiosks in India</b>, set at a golden-hour village fair. Play becomes candidate indicators for 17 constructs, validated against a standard psychometric battery before anything is reported.</p>
+            <ul class="tags"><li>TypeScript</li><li>PixiJS</li><li>Voice + touch</li><li>Psychometrics</li></ul>
+            <div class="links"><a class="link" href="https://behavioural-games.vercel.app">Visit →</a><a class="link" href="https://github.com/craftecosystem-ui/behavioural-games">Code</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="shot" href="https://anandak-assessment.vercel.app"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>anandak-assessment.vercel.app</span></div><img src="img/work/anandak.webp" alt="Anandak assessment" width="1600" height="900" loading="lazy"></div></a>
+          <div class="meta">
+            <p class="kind">Government programme · Madhya Pradesh</p>
+            <h3><a href="https://anandak-assessment.vercel.app">Anandak Suite</a></h3>
+            <p>IIT Kharagpur with the MP Rajya Anand Sansthan: a <b>bilingual psychometric assessment</b> across many parameters, its analytics dashboard, and certificates for Anandaks.</p>
+            <ul class="tags"><li>Next.js 15</li><li>TypeScript</li><li>Supabase Postgres</li></ul>
+            <div class="links"><a class="link" href="https://anandak-assessment.vercel.app">Assessment →</a><a class="link" href="https://anandak-certificate.vercel.app">Certificates →</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <a class="shot" href="https://ankits1802-autosql.vercel.app/"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>ankits1802-autosql.vercel.app</span></div><img src="img/work/autosql.webp" alt="AutoSQL" width="1600" height="900" loading="lazy"></div></a>
+          <div class="meta">
+            <p class="kind">Open source · NL → SQL</p>
+            <h3><a href="https://ankits1802-autosql.vercel.app/">AutoSQL</a></h3>
+            <p>An SQL IDE that turns questions into queries, then debugs, visualises and profiles them. Behind it, a 6.7B coder model fine-tuned with LoRA and QLoRA, and hybrid retrieval over the schema.</p>
+            <ul class="tags"><li>TypeScript</li><li>LoRA / QLoRA</li><li>FAISS + BM25</li></ul>
+            <div class="links"><a class="link" href="https://ankits1802-autosql.vercel.app/">Try it →</a><a class="link" href="https://github.com/ankits1802/AutoSQL">Code</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="media panel art" id="gateway-media"><div class="strip"><img src="img/work/gateway-kangra-shepherd.webp" alt="A shepherd in the Kangra style, painted through the gateway" width="640" height="640" loading="lazy"><img src="img/work/gateway-mughal-hunt.webp" alt="A hunt in the Mughal style, painted through the gateway" width="640" height="640" loading="lazy"></div></div>
+          <div class="meta">
+            <p class="kind">Generative API · IIT Kharagpur</p>
+            <h3><a href="https://github.com/craftecosystem-ui/image-generation-gateway">Indian Painting Gateway</a></h3>
+            <p>Paints any prompt in the <b>Kangra</b> or <b>Mughal</b> miniature style. It serves the two FLUX.1-dev LoRAs of <a class="inline" href="https://github.com/abhilashab4/Indian-painting-generator">Indian-painting-generator</a> on fal.ai, behind API Gateway and Lambda in Mumbai, with a daily cap counted in DynamoDB.</p>
+            <ul class="tags"><li>Python</li><li>AWS Lambda</li><li>DynamoDB</li><li>FLUX.1-dev</li></ul>
+            <div class="links"><a class="link" href="https://github.com/craftecosystem-ui/image-generation-gateway">Code</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="media panel" id="colloquia-media">
+<pre><span class="c">recording.m4a</span>
+  <span class="k">→</span> presigned S3 upload, idempotent
+  <span class="k">→</span> one elected worker, with rate-limit cooldown
+  <span class="k">→</span> transcript  <span class="c">Whisper / Deepgram</span>
+  <span class="k">→</span> analysis    <span class="c">themes, questions, follow-ups</span>
+  <span class="k">→</span> <span class="s">ready on the phone and the web</span></pre>
+          </div>
+          <div class="meta">
+            <p class="kind">Android + cloud · IIT Kharagpur</p>
+            <h3><a href="https://github.com/craftecosystem-ui/Colloquia">Colloquia</a></h3>
+            <p>Recording to transcript to analysis for a close-knit academic community. Terraform on AWS with EC2 and CloudFront, deployed from CI.</p>
+            <ul class="tags"><li>FastAPI</li><li>Prisma</li><li>Kotlin / Compose</li><li>Terraform</li></ul>
+            <div class="links"><a class="link" href="https://github.com/craftecosystem-ui/Colloquia">Code</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="open-source">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <div>
+          <p class="kicker"><span>02</span> Open source</p>
+          <h2>Built in the open</h2>
+        </div>
+        <p class="lede">Retrieval, agents, fine-tuning and the tools around them, each a working system with its code public.</p>
+      </header>
+      <div class="oss reveal">
+        <a href="https://github.com/ankits1802/semantic-rag"><h4>semantic-rag</h4><p>Production RAG with hybrid BM25 + dense retrieval, cross-encoder reranking, a benchmarking suite and a live dashboard.</p><small>Python · FAISS · Next.js</small></a>
+        <a href="https://github.com/ankits1802/multi-agent-orchestration-with-agentic-rag"><h4>Multi-agent orchestration</h4><p>Nine agents for sales analytics: questions in plain language, anomalies, forecasts, segments and executive reports.</p><small>Python · LangGraph · Agentic RAG</small></a>
+        <a href="https://github.com/ankits1802/Enterprise-AI-Agent-Driven-Customer-Onboarding-Workflow"><h4>Onboarding agents</h4><p>Tool-using agents that onboard customers over a legacy CRM with an undocumented API and unstructured files in S3.</p><small>Python · AWS · Tool use</small></a>
+        <a href="https://github.com/ankits1802/ragamala-painting-generator"><h4>Ragamala generator</h4><p>SDXL fine-tuned to paint Ragamala, conditioned on raga, style and time of day, with an API and a UI.</p><small>SDXL · LoRA / QLoRA · CLIP</small></a>
+        <a href="https://github.com/ankits1802/MetaExtract"><h4>MetaExtract</h4><p>Pulls structured fields out of rental agreements, from .docx or scanned images, with a choice of model providers.</p><small>FastAPI · OCR · Next.js</small></a>
+        <a href="https://github.com/ankits1802/Loan-Portfolio-Analytics-Dashboard"><h4>Loan portfolio analytics</h4><p>An agent that reads a loan tape: discovers the schema, maps it, validates it and charts the portfolio.</p><small>Python · Agents · Validation</small></a>
+        <a href="https://github.com/ankits1802/email-service"><h4>email-service</h4><p>A multi-tenant service that watches inboxes, summarises what matters and delivers it over WhatsApp.</p><small>TypeScript · Multi-tenant</small></a>
+        <a href="https://github.com/ankits1802?tab=repositories"><h4>Everything else</h4><p>Experiments, tools and the years of learning in between, all on GitHub.</p><small>github.com/ankits1802 →</small></a>
+      </div>
+      <details class="earlier reveal">
+        <summary>Earlier builds</summary>
+        <ul>
+          <li><a href="https://model-flow-three.vercel.app">ModelFlow</a>: ER diagrams and DFDs that stay in sync with the schema</li>
+          <li><a href="https://transaction-flow-analyser.vercel.app">TransactionFlowAnalyser</a>: conflict graphs, recoverability and deadlocks</li>
+          <li><a href="https://relationator.vercel.app">Relationator</a>: dependencies, relational algebra and decomposition checks</li>
+          <li><a href="https://edu-query-nu.vercel.app">EduQuery</a>: a citation-backed tutor for SQL and database theory</li>
+          <li><a href="https://sign-a-line.vercel.app">Sign-A-Line</a>: real-time American Sign Language to speech</li>
+          <li><a href="https://docu-wise.vercel.app">DocuWise</a>: ask questions of your documents</li>
+          <li><a href="https://predictron.vercel.app">Predictron</a>: anomaly detection and failure prediction</li>
+          <li><a href="https://imaginoir.vercel.app">Imaginoir</a> and <a href="https://fine-tune-alpha.vercel.app">FineTune</a>: text to abstract art, and an LSTM that composes piano</li>
+          <li><a href="https://translingua-web.vercel.app">TransLingua</a>: an English-to-French Transformer trained from scratch</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <div>
+          <p class="kicker"><span>03</span> Experience</p>
+          <h2>From electronics to AI in production</h2>
+        </div>
+        <p class="lede">It started with microcontrollers and circuit boards. Today it is agents, retrieval and voice for commerce, and research platforms for India's crafts.</p>
+      </header>
+      <ol class="timeline">
+        <li class="reveal">
+          <p class="when"><b>Jul 2026 – now</b>Bengaluru</p>
+          <div>
+            <h3>Senior AI Engineer <span>· Skai Lama</span></h3>
+            <ul class="points">
+              <li><b>Conversational and voice agents</b> with tool calling, memory and multi-step reasoning for merchant support, and real-time voice (speech → model → speech) tuned for latency.</li>
+              <li><b>RAG pipelines</b> over vector databases with semantic search and reranking, and <b>recommendation systems</b> that blend collaborative, content-based and hybrid ranking.</li>
+              <li>Evaluation for retrieval, recommendations and model answers: automated benchmarks, human feedback and monitoring.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when"><b>2025 – now</b>Kharagpur</p>
+          <div>
+            <h3>Researcher &amp; AI/ML Engineer <span>· AI CoE, IIT Kharagpur</span></h3>
+            <p class="where">Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform</p>
+            <ul class="points">
+              <li>Leads the Centre's digital platforms: <b>KalaVigyan</b>, the field and designer repositories on web and Android, <b>three 3D museums</b>, a learning study, the public site and its CMS, and kiosk-grade behavioural assessment.</li>
+              <li>From <b>May to August 2025</b>, a research internship under Prof. Priyadarshi Patnaik: SDXL fine-tuned with LoRA and QLoRA on ~2,000 annotated Ragamala paintings, <b>31% better stylistic coherence</b>, published at CMMR 2025 in London.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when"><b>Feb 2025 – Jun 2026</b>Remote</p>
+          <div>
+            <h3>AI/ML Engineer <span>· Abstrabit Technologies</span></h3>
+            <ul class="points">
+              <li>AI agents on LLMs and multimodal models for <b>5+ enterprise clients</b> in e-commerce and healthcare.</li>
+              <li>Agentic RAG that cut manual intervention by <b>36%</b> and resolved customer queries <b>41% faster</b>.</li>
+              <li>Led a GenAI product end to end, sized for <b>10,000+ B2B users</b>; fine-tuning and prompt strategy gave <b>+28% relevance</b> and <b>+33% domain accuracy</b>.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <p class="when"><b>2021 – 2025</b>Before</p>
+          <div class="compact">
+            <div><b>Machine Learning Intern</b>Internshala × IIT Madras Pravartak × NSDC<br><small>Dec 2024 – Feb 2025</small></div>
+            <div><b>Amazon ML Summer School</b>A cohort chosen at under 0.3%<br><small>Jul – Aug 2024</small></div>
+            <div><b>Salesforce Developer Intern</b>SmartInternz: Apex, Lightning and three superbadges<br><small>Dec 2023 – Jan 2024</small></div>
+            <div><b>Data Science Intern</b>Internshala<br><small>Mar – Apr 2023</small></div>
+            <div><b>Embedded Systems &amp; Robotics Intern</b>Ansoz Creations, Bhopal: Arduino, sensors and firmware<br><small>Oct – Nov 2021</small></div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="research">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <div>
+          <p class="kicker"><span>04</span> Research</p>
+          <h2>Papers and essays</h2>
+        </div>
+        <p class="lede">On what machines can learn from crafts and art, and how to make what they say trustworthy. The full record is on <a class="link" href="https://orcid.org/0009-0009-1282-0309">ORCID</a>.</p>
+      </header>
+      <div class="papers">
+        <article class="paper reveal">
+          <p class="venue">Muse India · Nov 2026</p>
+          <div><h3>Empowering Artisans Through Technology: Knowledge, Cultural Continuity, and the Future of Indian Craft</h3><p>An essay with Saurav Kumar. Craft is a system of knowledge, and technology should strengthen what artisans already know rather than make it obsolete.</p></div>
+        </article>
+        <article class="paper reveal">
+          <p class="venue">CMMR 2025 · UCL, London · Nov 2025</p>
+          <div><h3>Ragamala Paintings through the Lens of Artificial Intelligence: Retracing Aural-Textual-Visual Intermediality</h3><p>How music, poetry and painting meet in Ragamala, studied through a diffusion model fine-tuned on annotated paintings and their verses. 17th International Symposium on Computer Music Multidisciplinary Research.</p></div>
+        </article>
+        <article class="paper reveal">
+          <p class="venue">In preparation</p>
+          <div><h3>Hallucination Mitigation in Large Language Models</h3><p>Six models benchmarked on TruthfulQA and BIG-bench, with hybrid retrieval, a retrieval-augmented verification step and LoRA fine-tuning to cut factual errors.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="recognition">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <div>
+          <p class="kicker"><span>05</span> Recognition</p>
+          <h2>Honours, certifications, education</h2>
+        </div>
+        <p class="lede">A first rank in every degree so far, and the cloud certifications to put models into production.</p>
+      </header>
+      <div class="split">
+        <div class="reveal">
+          <p class="sub">Honours</p>
+          <ul class="list">
+            <li><b>Elite LeetCoder</b><span>2,100+ problems, all-time rank under 1,500 of 50M+ users</span><small>2026</small></li>
+            <li><b>Departmental Rank 1</b><span>Bihar Engineering University, Patna</span><small>2025</small></li>
+            <li><b>Amazon ML Summer School</b><span>Selected at a sub-0.3% rate</span><small>2024</small></li>
+            <li><b>NPTEL Topper</b><span>Highest marks in the Jan–Jun 2024 term, which led to research at IIT Kharagpur</span><small>2024</small></li>
+            <li><b>Double Gold Medallist</b><span>State Board of Technical Education, Bihar: the highest CGPA in the state, 2019–22</span><small>2022</small></li>
+          </ul>
+          <p class="sub" style="margin-top: 44px">Education</p>
+          <ul class="list">
+            <li><b>B.Tech, Computer Science &amp; Engineering</b><span>Sershah Engineering College, Sasaram · CGPA 9.16, departmental rank 1</span><small>2021 – 2025</small></li>
+            <li><b>Diploma, Electronics Engineering</b><span>Government Polytechnic, Gaya · CGPA 9.27, first rank all three years</span><small>2019 – 2022</small></li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <p class="sub">Certifications</p>
+          <ul class="list">
+            <li><b>Google Cloud Professional Machine Learning Engineer</b><span>Google Cloud</span><small>2026</small></li>
+            <li><b>AWS Certified Machine Learning – Specialty</b><span>Amazon Web Services · 910</span><small>2026</small></li>
+            <li><b>AWS Certified Machine Learning Engineer – Associate</b><span>Amazon Web Services · 896</span><small>2026</small></li>
+            <li><b>AWS Certified AI Practitioner</b><span>Amazon Web Services · 904</span><small>2026</small></li>
+            <li><b>CCNA: Networks, Switching and Enterprise</b><span>Cisco Networking Academy, with Cybersecurity Essentials</span><small>2024</small></li>
+            <li><b>Salesforce Superbadges</b><span>Apex Specialist, Process Automation Specialist, Developer Super Set</span><small>2024</small></li>
+          </ul>
+          <p class="sub" style="margin-top: 44px">Languages</p>
+          <ul class="list">
+            <li><b>English · Hindi</b><span>Spanish, French and German, learning</span><small></small></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="writing" hidden>
+    <div class="wrap">
+      <header class="section-head reveal">
+        <div>
+          <p class="kicker"><span>06</span> Writing</p>
+          <h2>Notes from the work</h2>
+        </div>
+        <p class="lede">What I learn building these systems, written down.</p>
+      </header>
+      <div class="posts" id="posts"></div>
+      <p class="more"><a class="link" href="blog/">All writing →</a></p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap reveal">
+      <p class="kicker" style="justify-content: center">Contact</p>
+      <h2>Let's build <i>something.</i></h2>
+      <p>Research collaborations, hard AI problems and products worth shipping. I read every message.</p>
+      <div class="row">
+        <a class="btn primary" href="mailto:ankits1802@gmail.com">ankits1802@gmail.com <span class="arr">→</span></a>
+        <a class="btn quiet" href="https://www.linkedin.com/in/ankits1802/">LinkedIn</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/ankits1802">GitHub</a>
+        <a href="https://orcid.org/0009-0009-1282-0309">ORCID</a>
+        <a href="https://leetcode.com/u/ankits1802/">LeetCode</a>
+        <a href="https://medium.com/@ankits1802">Medium</a>
+        <a href="https://aicraft.iitkgp.ac.in/people/ankit-kumar">AI CoE</a>
+      </div>
+    </div>
+  </section>
 </main>
 
-<script type="module">
-import { createOrb } from "./orb.js";
+<footer class="foot">
+  <div class="wrap">
+    <i>Full-time Thinker. Part-time Tinkerer.</i>
+    <span>© Ankit Kumar · The mandala and orb come from the AI CoE site, rebuilt in three.js</span>
+  </div>
+</footer>
 
-const MORPH_END = 0.62;
-const REST = { mandalaRotate: 0, mandalaScale: 0.88, ringOpacity: 0.1, coreOpacity: 0.14, glowOpacity: 0.35, glowScale: 1, orbScale: 1, orbOpacity: 1 };
-const SPRING = { stiffness: 140, damping: 30, mass: 0.4 };
-const START = 0.16;
-const params = new URLSearchParams(location.search);
-const capture = params.has("capture");
-if (capture) {
-  document.documentElement.classList.add("capture");
-  document.body.classList.add("capture");
-}
-const reduced = !capture && matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-const $ = (id) => document.getElementById(id);
-const ring = $("ring");
-const core = $("core");
-const glow = $("glow");
-const orbLayer = $("orb");
-const host = $("host");
-const beats = { intro: $("beat-intro"), craft: $("beat-craft"), intel: $("beat-intel"), outro: $("beat-outro") };
-
-function map(v, xs, ys) {
-  if (v <= xs[0]) return ys[0];
-  for (let i = 1; i < xs.length; i++) {
-    if (v <= xs[i]) return ys[i - 1] + ((v - xs[i - 1]) / (xs[i] - xs[i - 1])) * (ys[i] - ys[i - 1]);
-  }
-  return ys[ys.length - 1];
-}
-
-function band(v, a, b, c, d) {
-  if (v <= a || v >= d) return 0;
-  if (v < b) return (v - a) / (b - a);
-  if (v <= c) return 1;
-  return (d - v) / (d - c);
-}
-
-function apply(flow, spin = 0) {
-  const s = reduced ? REST : {
-    mandalaRotate: map(flow, [0, 1], [-90, 90]) + spin,
-    mandalaScale: map(flow, [0, 0.15, MORPH_END, 1], [1.12, 1.05, 0.46, 0.34]),
-    ringOpacity: map(flow, [0, 0.14, 0.4, 0.56], [0, 0.5, 0.16, 0]),
-    coreOpacity: map(flow, [0, 0.14, 0.5, 0.68], [0, 0.6, 0.3, 0]),
-    orbScale: map(flow, [0, 0.16, MORPH_END, 1], [0.62, 0.68, 1, 1]),
-    orbOpacity: map(flow, [0, 0.18, 0.58, 1], [0.18, 0.28, 1, 1]),
-    glowOpacity: map(flow, [0, 0.3, MORPH_END, 1], [0, 0.25, 0.85, 0.5]),
-    glowScale: map(flow, [0, MORPH_END, 1], [0.5, 1.05, 1]),
-  };
-  const mandala = `rotate(${s.mandalaRotate.toFixed(3)}deg) scale(${s.mandalaScale.toFixed(4)})`;
-  ring.style.transform = mandala;
-  core.style.transform = mandala;
-  ring.style.opacity = s.ringOpacity.toFixed(4);
-  core.style.opacity = s.coreOpacity.toFixed(4);
-  glow.style.transform = `scale(${s.glowScale.toFixed(4)})`;
-  glow.style.opacity = s.glowOpacity.toFixed(4);
-  orbLayer.style.transform = `scale(${s.orbScale.toFixed(4)})`;
-  orbLayer.style.opacity = s.orbOpacity.toFixed(4);
-}
-
-function show(el, o) {
-  el.style.opacity = o.toFixed(4);
-  el.style.transform = `translateY(${((1 - o) * 14).toFixed(2)}px)`;
-  el.style.visibility = o > 0.001 ? "visible" : "hidden";
-}
-
-function copyFor(flow) {
-  if (capture) {
-    show(beats.intro, 1);
-    show(beats.craft, 0);
-    show(beats.intel, 0);
-    show(beats.outro, 0);
-    const k = map(flow, [0.3, 0.5], [0, 1]);
-    $("pair-c").style.opacity = (1 - 0.7 * k).toFixed(3);
-    $("pair-i").style.opacity = (0.3 + 0.7 * k).toFixed(3);
-    return;
-  }
-  show(beats.intro, flow < START + 0.02 ? 1 : band(flow, -1, 0, 0.24, 0.31));
-  show(beats.craft, band(flow, 0.27, 0.33, 0.42, 0.48));
-  show(beats.intel, band(flow, 0.5, 0.57, 0.72, 0.79));
-  show(beats.outro, band(flow, 0.8, 0.88, 2, 3));
-  $("cue").style.opacity = map(flow, [START, START + 0.05], [1, 0]).toFixed(3);
-}
-
-const orb = createOrb($("orb-canvas"), { pixelRatio: capture ? Number(params.get("dpr") || 1) : Math.min(devicePixelRatio || 1, 2) });
-function sizeOrb() {
-  const w = host.clientWidth;
-  orb.resize(w, w);
-}
-sizeOrb();
-await document.fonts.ready;
-
-if (capture) {
-  const LOOP = 8.4;
-  const FULL = 0.14;
-  const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
-  const progressAt = (t) => {
-    if (t < 0.6) return FULL;
-    if (t < 4.0) return FULL + (0.72 - FULL) * ease((t - 0.6) / 3.4);
-    if (t < 5.4) return 0.72;
-    if (t < 7.8) return 0.72 - (0.72 - FULL) * ease((t - 5.4) / 2.4);
-    return FULL;
-  };
-  window.__hero = {
-    loop: LOOP,
-    render(t) {
-      const time = ((t % LOOP) + LOOP) % LOOP;
-      const flow = progressAt(time);
-      apply(flow, (360 / 28) * (time / LOOP));
-      copyFor(flow);
-      const shaderTime = (time / LOOP) * Math.PI * 2;
-      orb.render(shaderTime, 0, Math.PI * 2);
-      return flow;
-    },
-    ready: true,
-  };
-} else {
-  const story = $("story");
-  let target = START;
-  let value = 0;
-  let velocity = 0;
-  let rotation = 0;
-  let last = performance.now();
-  const measure = () => {
-    const range = story.offsetHeight - innerHeight;
-    const s = range > 0 ? Math.min(1, Math.max(0, -story.getBoundingClientRect().top / range)) : 0;
-    target = START + s * (1 - START);
-  };
-  addEventListener("scroll", measure, { passive: true });
-  addEventListener("resize", () => {
-    sizeOrb();
-    measure();
-  });
-  measure();
-  const frame = (now) => {
-    const dt = Math.min(0.05, (now - last) / 1000);
-    last = now;
-    if (reduced) {
-      value = target;
-    } else {
-      const steps = 4;
-      const h = dt / steps;
-      for (let i = 0; i < steps; i++) {
-        const force = -SPRING.stiffness * (value - target) - SPRING.damping * velocity;
-        velocity += (force / SPRING.mass) * h;
-        value += velocity * h;
-      }
-    }
-    apply(value);
-    copyFor(value);
-    if (!reduced) rotation += dt * 0.15;
-    orb.render(reduced ? 0 : now / 1000, rotation);
-    requestAnimationFrame(frame);
-  };
-  requestAnimationFrame(frame);
-}
-</script>
+<script type="module" src="main.js"></script>
 </body>
 </html>

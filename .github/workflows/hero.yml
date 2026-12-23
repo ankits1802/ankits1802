@@ -5,13 +5,13 @@ on:
     inputs:
       fps:
         description: Frames per second
-        default: "20"
-      quality:
-        description: WebP quality
-        default: "64"
+        default: "15"
+      only:
+        description: Parts to render
+        default: "hero,og,svg,previews,mockups,capture"
   push:
     branches-ignore: [main]
-    paths: ["site/**", ".github/scripts/render-hero.mjs", ".github/workflows/hero.yml"]
+    paths: ["site/**", "blog/**", "assets/*.svg", ".github/scripts/**", ".github/workflows/hero.yml"]
 
 permissions:
   contents: read
@@ -19,11 +19,12 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     env:
-      FPS: ${{ inputs.fps || '20' }}
-      QUALITY: ${{ inputs.quality || '64' }}
-      DPR: "1.5"
+      FPS: ${{ inputs.fps || '15' }}
+      ONLY: ${{ inputs.only || 'previews,mockups' }}
+      DPR: "2"
+      MOCKUP_HOSTS: '{"kalavigyan":"kalavigyan.vercel.app","carved-mountain":"carved-mountain.vercel.app","clay-traditions":"clay-traditions.vercel.app","hand-block":"hand-block-museum.vercel.app","aicoe":"aicraft.iitkgp.ac.in","immersive-episteme":"immersive-episteme.vercel.app","field-repository":"field-repository.vercel.app","designer-repository":"designer-repository.vercel.app","bodha":"bodhaai.co","behavioural-games":"behavioural-games.vercel.app","anandak":"anandak-assessment.vercel.app","autosql":"ankits1802-autosql.vercel.app"}'
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -31,21 +32,38 @@ jobs:
           node-version: 24
       - name: Install the WebP tools
         run: sudo apt-get update -qq && sudo apt-get install -y -qq webp
-      - name: Install Chromium
-        run: npm install --no-save --no-package-lock playwright@1.66.1 && npx playwright install --with-deps chromium
-      - name: Render every frame
+      - name: Install Chromium and the site builder
+        run: npm install --no-save --no-package-lock playwright@1.66.1 marked marked-highlight highlight.js && npx playwright install --with-deps chromium
+      - name: Build the site, drafts included for preview
+        run: INCLUDE_DRAFTS=1 node .github/scripts/build-site.mjs
+      - name: Render
         run: node .github/scripts/render-hero.mjs
-      - name: Encode the loop
+      - name: Encode
         run: |
+          shopt -s nullglob
           mkdir -p out
-          img2webp -loop 0 -lossy -q "$QUALITY" -m 6 -d $(( 1000 / FPS )) hero-frames/f*.png -o out/hero.webp
-          count=$(ls hero-frames | wc -l)
-          for k in 0 1 2 3 4 5 6 7; do
-            i=$(( k * count / 8 ))
-            cp "hero-frames/f$(printf '%04d' "$i").png" "out/still-$k.png"
-          done
-          cp site-previews/*.png out/
-          ls -la out
+          if [ -d hero-frames ]; then
+            for q in 86 80; do
+              img2webp -loop 0 -lossy -q "$q" -m 6 -sharp_yuv -d $(( 1000 / FPS )) hero-frames/f*.png -o "out/hero-q$q.webp" \
+                || img2webp -loop 0 -lossy -q "$q" -m 6 -d $(( 1000 / FPS )) hero-frames/f*.png -o "out/hero-q$q.webp"
+            done
+            count=$(ls hero-frames | wc -l)
+            for k in 0 2 4 6; do
+              i=$(( k * count / 8 ))
+              cp "hero-frames/f$(printf '%04d' "$i").png" "out/still-$k.png"
+            done
+            cp hero-frames/f0000.png out/seam-start.png
+            for q in 86 80; do
+              webpmux -get frame 40 "out/hero-q$q.webp" -o "out/decoded-q$q.webp" && dwebp -quiet "out/decoded-q$q.webp" -o "out/decoded-q$q.png" && rm "out/decoded-q$q.webp"
+            done
+          fi
+          if [ -d out/mockups ]; then
+            for f in out/mockups/*.png; do
+              cwebp -quiet -q 84 -alpha_q 100 -m 6 -sharp_yuv "$f" -o "${f%.png}.webp"
+              rm "$f"
+            done
+          fi
+          ls -laR out
       - uses: actions/upload-artifact@v7
         with:
           name: hero
