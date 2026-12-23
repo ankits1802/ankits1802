@@ -180,26 +180,25 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 
 <sub>Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform: digital infrastructure for documenting, studying and presenting India's handicrafts. Every repository lives in <a href="https://github.com/craftecosystem-ui">craftecosystem-ui</a>.</sub>
 
+<h4><img src="assets/icons/box.svg" width="26" align="top" alt=""/>&nbsp; Three museums you walk through in the browser</h4>
+
+<p align="center">
+<a href="https://carved-mountain.vercel.app"><img src="assets/museums/carved-mountain.jpg" width="32%" alt="The Carved Mountain: a sandstone palace court with a tiered tower, domed pavilions and a waterfall"/></a>
+<a href="https://clay-traditions.vercel.app/"><img src="assets/museums/clay-traditions.jpg" width="32%" alt="Clay Traditions: earth, water, hand and fire"/></a>
+<a href="https://hand-block-museum.vercel.app/"><img src="assets/museums/hand-block-printing.jpg" width="32%" alt="Hand Block Printing: printed textiles hanging in a sunlit gallery"/></a>
+</p>
+
+<p><a href="https://carved-mountain.vercel.app"><b>The Carved Mountain</b></a> is a palace cut from one mountain: a hall of sixty-four pillars, a vaulted nave, a marble gallery and a stepwell with a waterfall. The sculpture is scanned, any piece turns in the light of its own room, and a printable guide and QR labels serve readers without 3D. <a href="https://clay-traditions.vercel.app/"><b>Clay Traditions</b></a> gathers Bankura terracotta, the votive plaques of Molela and Longpi black pottery in one pavilion, and <a href="https://hand-block-museum.vercel.app/"><b>Hand Block Printing</b></a> walks the craft of carved wood, natural dye and cloth. Real-time 3D, with a curators' studio behind all three.</p>
+<sub><code>Next.js 16</code> <code>React 19</code> <code>Three.js</code> <code>React Three Fiber</code> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-stone">stone</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-clay">clay</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough">block printing</a></sub>
+
+<br/><br/>
+
 <table>
 <tr>
 <td colspan="2" valign="top">
 <h4><img src="assets/icons/book-open.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://kalavigyan.vercel.app">KalaVigyan</a>: India's crafts and the science behind them</h4>
 <p>A research platform where every craft on the IIT master list reads as a <b>monograph of cited facts</b>, from its process and chemistry to its place, its people and its pictures. A question in <b>any of thirteen languages</b> is answered at the depth the reader picks, with <b>a source under every sentence</b>; a sentence without one is never shown. The knowledge is built by contributors' AI agents through an <b>MCP server whose gates check every quote against its source</b>, mapped on a craft atlas, read aloud word by word, and released as open data under CC BY 4.0.</p>
 <sub><code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>MCP + OAuth 2.1</code> <code>13 languages</code> · <a href="https://github.com/craftecosystem-ui/KalaVigyan">repo</a></sub>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<h4><img src="assets/icons/box.svg" width="26" align="top" alt=""/>&nbsp; Three museums you walk through in the browser</h4>
-<table>
-<tr>
-<td width="33%" valign="top"><a href="https://carved-mountain.vercel.app"><img src="assets/museums/carved-mountain.jpg" width="100%" alt="The Carved Mountain: a sandstone palace court with a tiered tower, domed pavilions and a waterfall"/></a><br/><b><a href="https://carved-mountain.vercel.app">The Carved Mountain</a></b><br/><sub>A palace cut from one mountain: a hall of sixty-four pillars, a vaulted nave, a marble gallery and a stepwell with a waterfall. The sculpture is scanned, and any piece turns in the light of its own room.</sub></td>
-<td width="33%" valign="top"><a href="https://clay-traditions.vercel.app/"><img src="assets/museums/clay-traditions.jpg" width="100%" alt="Clay Traditions: earth, water, hand and fire"/></a><br/><b><a href="https://clay-traditions.vercel.app/">Clay Traditions</a></b><br/><sub>Bankura terracotta, the votive plaques of Molela and Longpi black pottery, in one pavilion built from architectural drawings.</sub></td>
-<td width="33%" valign="top"><a href="https://hand-block-museum.vercel.app/"><img src="assets/museums/hand-block-printing.jpg" width="100%" alt="Hand Block Printing: printed textiles hanging in a sunlit gallery"/></a><br/><b><a href="https://hand-block-museum.vercel.app/">Hand Block Printing</a></b><br/><sub>Carved wood, natural dye and cloth: a walk through the craft of printing by hand.</sub></td>
-</tr>
-</table>
-<p>Real-time 3D with a curators' studio behind it. The newest adds a printable guide for readers without 3D, and QR labels that open a work or a room.</p>
-<sub><code>Next.js 16</code> <code>React 19</code> <code>Three.js</code> <code>React Three Fiber</code> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-stone">stone</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-clay">clay</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough">block printing</a></sub>
 </td>
 </tr>
 <tr>
