@@ -274,13 +274,14 @@ await document.fonts.ready;
 
 if (capture) {
   const LOOP = 8.4;
+  const FULL = 0.14;
   const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
   const progressAt = (t) => {
-    if (t < 0.6) return START;
-    if (t < 4.0) return START + (0.72 - START) * ease((t - 0.6) / 3.4);
+    if (t < 0.6) return FULL;
+    if (t < 4.0) return FULL + (0.72 - FULL) * ease((t - 0.6) / 3.4);
     if (t < 5.4) return 0.72;
-    if (t < 7.8) return 0.72 - (0.72 - START) * ease((t - 5.4) / 2.4);
-    return START;
+    if (t < 7.8) return 0.72 - (0.72 - FULL) * ease((t - 5.4) / 2.4);
+    return FULL;
   };
   window.__hero = {
     loop: LOOP,

@@ -46,5 +46,28 @@ for (let i = 0; i < frames; i++) {
   await page.screenshot({ path: path.join(out, `f${String(i).padStart(4, "0")}.png`), omitBackground: true, clip: { x: 0, y: 0, width, height } });
 }
 console.log(`rendered ${frames} frames at ${fps} fps, loop ${loop}s`);
+
+const previews = path.resolve(process.env.PREVIEW_DIR || "site-previews");
+await rm(previews, { recursive: true, force: true });
+await mkdir(previews, { recursive: true });
+for (const [label, size] of [["desktop", { width: 1440, height: 900 }], ["phone", { width: 390, height: 844 }]]) {
+  const view = await browser.newPage({ viewport: size, deviceScaleFactor: 2 });
+  view.on("pageerror", (error) => {
+    console.error(`[${label} page error] ${error.message}`);
+    process.exitCode = 1;
+  });
+  await view.goto("http://127.0.0.1:4173/index.html", { waitUntil: "networkidle" });
+  await view.waitForTimeout(1500);
+  const story = await view.evaluate(() => document.getElementById("story").offsetHeight - innerHeight);
+  for (const [name, at] of [["0-top", 0], ["1-craft", 0.2], ["2-handover", 0.42], ["3-intelligence", 0.6], ["4-bridge", 0.95]]) {
+    await view.evaluate((y) => window.scrollTo(0, y), Math.round(story * at));
+    await view.waitForTimeout(1600);
+    await view.screenshot({ path: path.join(previews, `${label}-${name}.png`) });
+  }
+  await view.evaluate(() => document.getElementById("work").scrollIntoView());
+  await view.waitForTimeout(800);
+  await view.screenshot({ path: path.join(previews, `${label}-5-work.png`) });
+  await view.close();
+}
 await browser.close();
 server.close();

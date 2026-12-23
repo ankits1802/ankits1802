@@ -8,7 +8,7 @@ on:
         default: "24"
       quality:
         description: WebP quality
-        default: "70"
+        default: "68"
   push:
     branches-ignore: [main]
     paths: ["site/**", ".github/scripts/render-hero.mjs", ".github/workflows/hero.yml"]
@@ -22,7 +22,8 @@ jobs:
     timeout-minutes: 30
     env:
       FPS: ${{ inputs.fps || '24' }}
-      QUALITY: ${{ inputs.quality || '70' }}
+      QUALITY: ${{ inputs.quality || '68' }}
+      DPR: "1.5"
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -43,6 +44,7 @@ jobs:
             i=$(( k * count / 8 ))
             cp "hero-frames/f$(printf '%04d' "$i").png" "out/still-$k.png"
           done
+          cp site-previews/*.png out/
           ls -la out
       - uses: actions/upload-artifact@v7
         with:
