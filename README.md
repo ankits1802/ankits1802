@@ -1,4 +1,6 @@
-<a href="https://www.linkedin.com/in/ankits1802/"><img src="assets/hero.svg" width="100%" alt="Ankit Kumar — AI Systems Engineer, Researcher, Builder"/></a>
+<a href="https://ankits1802.github.io/ankits1802/"><img src="assets/hero.webp" width="100%" alt="Ankit Kumar. A gold mandala turns, contracts and dissolves as a violet AI orb rises through it"/></a>
+
+<p align="center"><sub>Craft becoming intelligence. <a href="https://ankits1802.github.io/ankits1802/"><b>Scroll it yourself ↗</b></a></sub></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ankits1802/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=780&lines=Senior+AI+Engineer+%40+Skai+Lama;Researcher+%26+AI%2FML+Engineer+%C2%B7+AI+CoE%2C+IIT+Kharagpur;RAG+%C2%B7+agents+%C2%B7+inference+%C2%B7+cloud+%C2%B7+HPC+%C2%B7+electronics;From+microcontrollers+to+multi-agent+systems;From+research+idea+to+production+system" alt="Typing intro"/></a>
@@ -31,7 +33,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <img src="assets/icons/landmark.svg" width="40" alt=""/><br/>
 <b>Institution</b><br/>
 <sub>AI CoE · IIT Kharagpur</sub>
-<p>Leading the CoE's digital portals: field documentation, designer workshops, transcription, 3D virtual museums, the public CMS and kiosk-grade behavioural assessment.</p>
+<p>Leading the CoE's digital platforms: the KalaVigyan research platform, field documentation, designer workshops, three 3D museums, a learning study, the public CMS and kiosk-grade behavioural assessment.</p>
 </td>
 <td width="33%" valign="top">
 <img src="assets/icons/book-open.svg" width="40" alt=""/><br/>
@@ -136,7 +138,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <ul>
 <li><b>Next.js 16 / React 19</b>, TypeScript, Tailwind</li>
 <li><b>Kotlin + Jetpack Compose</b> Android apps with offline-first sync</li>
-<li>Real-time <b>3D museums</b> in Three.js and React Three Fiber</li>
+<li>Real-time <b>3D museums</b> and scroll-driven <b>WebGL</b> in Three.js and React Three Fiber</li>
 <li>Automated <b>.docx / PDF report generation</b> with prose, tables and photos</li>
 <li>Headless CMSs and admin consoles</li>
 </ul>
@@ -176,48 +178,74 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 
 ## <img src="assets/icons/landmark.svg" width="34" align="top" alt=""/>&nbsp; Built for IIT Kharagpur
 
-<sub>Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform: digital infrastructure for documenting, studying and presenting India's handicrafts.</sub>
+<sub>Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform: digital infrastructure for documenting, studying and presenting India's handicrafts. Every repository lives in <a href="https://github.com/craftecosystem-ui">craftecosystem-ui</a>.</sub>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h4><img src="assets/icons/globe.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://aicraft.iitkgp.ac.in/">AI CoE public platform + CMS</a></h4>
-<p>The Centre's public digital presence and the invisible CMS behind it, shipped as one application on the institute's domain.</p>
-<sub><code>Next.js</code> <code>TypeScript</code> <code>Headless CMS</code> · <a href="https://github.com/cxacraftecosystem-ui/cxa-cms">repo</a></sub>
-</td>
-<td width="50%" valign="top">
-<h4><img src="assets/icons/notebook-pen.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://field-repository.vercel.app/">Field Repository</a></h4>
-<p>Field documentation for artisan crafts: record artisans, products, processes, tools and workshops, and run <b>structured interviews that transcribe themselves</b>. Work moves up a review ladder and exports as a research-ready dataset, all captured <b>offline, in the field</b>.</p>
-<sub><code>Kotlin</code> <code>Jetpack Compose</code> <code>Web</code> <code>Speech-to-text</code> · <a href="https://github.com/cxacraftecosystem-ui/documentation-portal">repo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4><img src="assets/icons/pen-tool.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://designer-repository.vercel.app/">Designer Repository</a></h4>
-<p>API-first, full-stack app for craft and textile designers running design and prototype workshops. It captures every stage on phone or browser at three tiers, then <b>generates the workshop report</b> (prose, tables, photographs) as <code>.docx</code> or PDF.</p>
-<sub><code>Kotlin</code> <code>Android</code> <code>API-first</code> <code>Document generation</code> · <a href="https://github.com/cxacraftecosystem-ui/designer-portal">repo</a></sub>
-</td>
-<td width="50%" valign="top">
-<h4><img src="assets/icons/mic.svg" width="26" align="top" alt=""/>&nbsp; Colloquia</h4>
-<p>Recording → transcription → AI analysis for a close-knit academic community. Idempotent presigned S3 uploads, a single-elected async worker with rate-limit cooldown, Whisper/Deepgram transcription and LLM analysis. Terraform on AWS (EC2 + CloudFront), deployed from CI.</p>
-<sub><code>FastAPI</code> <code>Prisma</code> <code>Kotlin/Compose</code> <code>Terraform</code> <code>AWS</code> · <a href="https://github.com/cxacraftecosystem-ui/Colloquia">repo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4><img src="assets/icons/box.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://hand-block-museum.vercel.app/">Virtual Museums</a></h4>
-<p>A real-time <b>3D walkthrough museum</b> of hand-block printing, and its sibling, the <b>Clay Traditions Pavilion</b> (Bankura terracotta, Molela votive plaques, Longpi black pottery), built from architectural drawings. Both deployments share one codebase, Postgres database and S3 bucket.</p>
-<sub><code>Next.js 16</code> <code>React 19</code> <code>Three.js</code> <code>React Three Fiber</code> · <a href="https://github.com/cxacraftecosystem-ui/virtual-walkthrough">museum</a> · <a href="https://github.com/cxacraftecosystem-ui/virtual-walkthrough-clay">pavilion</a></sub>
-</td>
-<td width="50%" valign="top">
-<h4><img src="assets/icons/gamepad-2.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://behavioural-games.vercel.app">Behavioural Games</a></h4>
-<p>Research-grade behavioural assessment for <b>public kiosks in India</b>: touch-first, voice-optional games at a golden-hour village fair. Gameplay becomes candidate indicators for 17 constructs, which are validated against a standard psychometric battery before anything is reported.</p>
-<sub><code>TypeScript</code> <code>Multilingual voice + touch</code> <code>Psychometrics</code> · <a href="https://github.com/cxacraftecosystem-ui/behavioural-games">repo</a></sub>
+<td colspan="2" valign="top">
+<h4><img src="assets/icons/book-open.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://kalavigyan.vercel.app">KalaVigyan</a>: India's crafts and the science behind them</h4>
+<p>A research platform where every craft on the IIT master list reads as a <b>monograph of cited facts</b>, from its process and chemistry to its place, its people and its pictures. A question in <b>any of thirteen languages</b> is answered at the depth the reader picks, with <b>a source under every sentence</b>; a sentence without one is never shown. The knowledge is built by contributors' AI agents through an <b>MCP server whose gates check every quote against its source</b>, mapped on a craft atlas, read aloud word by word, and released as open data under CC BY 4.0.</p>
+<sub><code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>MCP + OAuth 2.1</code> <code>13 languages</code> · <a href="https://github.com/craftecosystem-ui/KalaVigyan">repo</a></sub>
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<h4><img src="assets/icons/flower-2.svg" width="26" align="top" alt=""/>&nbsp; Anandak Suite: IIT Kharagpur × Madhya Pradesh Rajya Anand Sansthan</h4>
+<h4><img src="assets/icons/box.svg" width="26" align="top" alt=""/>&nbsp; Three museums you walk through in the browser</h4>
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://carved-mountain.vercel.app"><img src="assets/museums/carved-mountain.jpg" width="100%" alt="The Carved Mountain: a sandstone palace court with a tiered tower, domed pavilions and a waterfall"/></a><br/><b><a href="https://carved-mountain.vercel.app">The Carved Mountain</a></b><br/><sub>A palace cut from one mountain: a hall of sixty-four pillars, a vaulted nave, a marble gallery and a stepwell with a waterfall. The sculpture is scanned, and any piece turns in the light of its own room.</sub></td>
+<td width="33%" valign="top"><a href="https://clay-traditions.vercel.app/"><img src="assets/museums/clay-traditions.jpg" width="100%" alt="Clay Traditions: earth, water, hand and fire"/></a><br/><b><a href="https://clay-traditions.vercel.app/">Clay Traditions</a></b><br/><sub>Bankura terracotta, the votive plaques of Molela and Longpi black pottery, in one pavilion built from architectural drawings.</sub></td>
+<td width="33%" valign="top"><a href="https://hand-block-museum.vercel.app/"><img src="assets/museums/hand-block-printing.jpg" width="100%" alt="Hand Block Printing: printed textiles hanging in a sunlit gallery"/></a><br/><b><a href="https://hand-block-museum.vercel.app/">Hand Block Printing</a></b><br/><sub>Carved wood, natural dye and cloth: a walk through the craft of printing by hand.</sub></td>
+</tr>
+</table>
+<p>Real-time 3D with a curators' studio behind it. The newest adds a printable guide for readers without 3D, and QR labels that open a work or a room.</p>
+<sub><code>Next.js 16</code> <code>React 19</code> <code>Three.js</code> <code>React Three Fiber</code> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-stone">stone</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-clay">clay</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough">block printing</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4><img src="assets/icons/notebook-pen.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://field-repository.vercel.app/">Field Repository</a></h4>
+<p>Field documentation for artisan crafts: record artisans, products, processes, tools and workshops, and run <b>structured interviews that transcribe themselves</b>, all captured <b>offline, in the field</b>. <b>Ask the archive</b> puts one question to many recordings and answers with checked citations, and thematic coding, field-visit reports and usage analytics turn the recordings into research.</p>
+<sub><code>Kotlin</code> <code>Jetpack Compose</code> <code>FastAPI</code> <code>Next.js</code> <code>Speech-to-text</code> · <a href="https://github.com/craftecosystem-ui/documentation-portal">repo</a></sub>
+</td>
+<td width="50%" valign="top">
+<h4><img src="assets/icons/pen-tool.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://designer-repository.vercel.app/">Designer Repository</a></h4>
+<p>API-first, full-stack app for craft and textile designers running design and prototype workshops. It captures every stage on phone or browser, then <b>writes the workshop report</b> (prose, tables, photographs) as <code>.docx</code> or PDF. It shares the archive questions, coding and analytics of the Field Repository and <b>links an artisan across both portals</b> with their consent.</p>
+<sub><code>Kotlin</code> <code>Android</code> <code>FastAPI</code> <code>Next.js</code> <code>Document generation</code> · <a href="https://github.com/craftecosystem-ui/designer-portal">repo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4><img src="assets/icons/globe.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://aicraft.iitkgp.ac.in/">AI CoE public platform + CMS</a></h4>
+<p>The Centre's public digital presence and the invisible CMS behind it, shipped as one application on the institute's domain. Its story chapter turns a <b>28-fold mandala into a voice-reactive AI orb</b> as the reader scrolls: the piece at the top of this page.</p>
+<sub><code>Next.js</code> <code>TypeScript</code> <code>Headless CMS</code> <code>WebGL</code> · <a href="https://github.com/craftecosystem-ui/cxa-cms">repo</a></sub>
+</td>
+<td width="50%" valign="top">
+<h4><img src="assets/icons/flask-conical.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://immersive-episteme.vercel.app">Immersive Episteme</a></h4>
+<p><b>Does a walk through 3D teach a craft better than a visual course?</b> Each participant learns one hand-block-printing tradition through one of two doors, drawn from the same cited stage templates under the same time limit. One knowledge model, study engine, telemetry pipeline and research console sit behind both.</p>
+<sub><code>Next.js 16</code> <code>PostgreSQL</code> <code>Three.js</code> <code>Learning analytics</code> · <a href="https://github.com/craftecosystem-ui/immersive-episteme">repo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4><img src="assets/icons/palette.svg" width="26" align="top" alt=""/>&nbsp; Indian Painting Gateway</h4>
+<p>An HTTP API that paints any prompt in the <b>Kangra</b> or <b>Mughal</b> miniature style. It serves the two FLUX.1-dev LoRAs from <a href="https://github.com/abhilashab4/Indian-painting-generator">Indian-painting-generator</a> on fal.ai, behind API Gateway and Lambda in Mumbai, with a daily image cap counted in DynamoDB.</p>
+<sub><code>Python</code> <code>AWS Lambda</code> <code>API Gateway</code> <code>DynamoDB</code> <code>FLUX.1-dev</code> · <a href="https://github.com/craftecosystem-ui/image-generation-gateway">repo</a></sub>
+</td>
+<td width="50%" valign="top">
+<h4><img src="assets/icons/mic.svg" width="26" align="top" alt=""/>&nbsp; Colloquia</h4>
+<p>Recording → transcription → AI analysis for a close-knit academic community. Idempotent presigned S3 uploads, a single-elected async worker with rate-limit cooldown, Whisper/Deepgram transcription and LLM analysis. Terraform on AWS (EC2 + CloudFront), deployed from CI.</p>
+<sub><code>FastAPI</code> <code>Prisma</code> <code>Kotlin/Compose</code> <code>Terraform</code> <code>AWS</code> · <a href="https://github.com/craftecosystem-ui/Colloquia">repo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4><img src="assets/icons/gamepad-2.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://behavioural-games.vercel.app">Behavioural Games</a></h4>
+<p>Research-grade behavioural assessment for <b>public kiosks in India</b>: touch-first, voice-optional games at a golden-hour village fair. Gameplay becomes candidate indicators for 17 constructs, which are validated against a standard psychometric battery before anything is reported.</p>
+<sub><code>TypeScript</code> <code>Multilingual voice + touch</code> <code>Psychometrics</code> · <a href="https://github.com/craftecosystem-ui/behavioural-games">repo</a></sub>
+</td>
+<td width="50%" valign="top">
+<h4><img src="assets/icons/flower-2.svg" width="26" align="top" alt=""/>&nbsp; Anandak Suite: IIT Kharagpur × MP Rajya Anand Sansthan</h4>
 <p>A joint programme with the Government of Madhya Pradesh: a <b>bilingual (English/Hindi) multi-parameter psychometric assessment platform</b>, its analytics dashboard, and certificate issuance for Anandaks.</p>
 <sub><code>Next.js 15</code> <code>React</code> <code>TypeScript</code> <code>Supabase Postgres</code> · <a href="https://anandak-assessment.vercel.app">assessment</a> · <a href="https://anandak-dashboard.vercel.app">dashboard</a> · <a href="https://anandak-certificate.vercel.app">certificates</a> · <a href="https://anandak-certificate-downloader.vercel.app">downloader</a></sub>
 </td>
@@ -254,9 +282,14 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <h4><img src="assets/icons/stethoscope.svg" width="26" align="top" alt=""/>&nbsp; ChartMate: AI clinical documentation <sub>(private)</sub></h4>
 <p>Record or dictate a visit, and the AI drafts the note (SOAP, H&P, telehealth, addendum). Clinicians review CPT/CDI codes and finalise straight to the EHR. A Next.js 16 front end runs on FastAPI microservices (a gateway plus 10 services and a worker) with PostgreSQL and SQS/SNS, and a single-command local stack.</p>
+</td>
+<td width="50%" valign="top">
+<h4><img src="assets/icons/shield-check.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://www.bodhaai.co">Bodha Assure</a>: clinical coding review</h4>
+<p>Reads each visit note, checks the billed codes (E/M with modifiers, add-ons, ICD-10-CM) against the documentation, and routes it: ready to approve, needs a coder, ask the provider, or compliance. Approved claims leave as claim lines or <b>X12 837P</b> files for the practice's clearinghouse. One structured model call per note, on Vertex AI where PHI is involved.</p>
+<sub><code>Next.js</code> <code>FastAPI</code> <code>Postgres</code> <code>OpenTofu</code> <code>AWS</code> · <a href="https://github.com/ankits1802/bodha-coder">repo</a></sub>
 </td>
 </tr>
 </table>
