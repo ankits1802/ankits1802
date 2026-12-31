@@ -24,7 +24,7 @@ jobs:
       FPS: ${{ inputs.fps || '15' }}
       ONLY: ${{ inputs.only || 'previews,mockups' }}
       DPR: "2"
-      MOCKUP_HOSTS: '{"kalavigyan":"kalavigyan.vercel.app","carved-mountain":"carved-mountain.vercel.app","clay-traditions":"clay-traditions.vercel.app","hand-block":"hand-block-museum.vercel.app","aicoe":"aicraft.iitkgp.ac.in","immersive-episteme":"immersive-episteme.vercel.app","field-repository":"field-repository.vercel.app","designer-repository":"designer-repository.vercel.app","bodha":"bodhaai.co","behavioural-games":"behavioural-games.vercel.app","anandak":"anandak-assessment.vercel.app","autosql":"ankits1802-autosql.vercel.app"}'
+      MOCKUP_HOSTS: '{"kalavigyan":"kalavigyan.vercel.app","great-bell":"great-bell.vercel.app","sutradhar":"sutradhar-museums.vercel.app","carved-mountain":"carved-mountain.vercel.app","clay-traditions":"clay-traditions.vercel.app","hand-block":"hand-block-museum.vercel.app","aicoe":"aicraft.iitkgp.ac.in","immersive-episteme":"immersive-episteme.vercel.app","field-repository":"field-repository.vercel.app","designer-repository":"designer-repository.vercel.app","bodha":"bodhaai.co","behavioural-games":"behavioural-games.vercel.app","anandak":"anandak-assessment.vercel.app","autosql":"ankits1802-autosql.vercel.app"}'
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

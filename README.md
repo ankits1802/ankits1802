@@ -3,7 +3,7 @@
 <p align="center"><sub><a href="https://ankits1802.github.io/ankits1802/"><b>Scroll the live version on my site →</b></a></sub></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ankits1802/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=780&lines=Senior+AI+Engineer+%40+Skai+Lama;Researcher+%26+AI%2FML+Engineer+%C2%B7+AI+CoE%2C+IIT+Kharagpur;RAG+%C2%B7+agents+%C2%B7+inference+%C2%B7+cloud+%C2%B7+HPC+%C2%B7+electronics;From+microcontrollers+to+multi-agent+systems;From+research+idea+to+production+system" alt="Typing intro"/></a>
+  <a href="https://www.linkedin.com/in/ankits1802/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=780&lines=Senior+AI+Engineer+%40+Skai+Lama;Researcher+%26+AI%2FML+Engineer+%C2%B7+AI+CoE%2C+IIT+Kharagpur;RAG+%C2%B7+agents+%C2%B7+inference+%C2%B7+cloud+%C2%B7+HPC+%C2%B7+electronics;From+microcontrollers+to+multi-agent+systems;Four+3D+museums%2C+in+22+Indian+languages;From+research+idea+to+production+system" alt="Typing intro"/></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <img src="assets/icons/landmark.svg" width="40" alt=""/><br/>
 <b>Institution</b><br/>
 <sub>AI CoE · IIT Kharagpur</sub>
-<p>Leading the CoE's digital platforms: the KalaVigyan research platform, field documentation, designer workshops, three 3D museums, a learning study, the public CMS and kiosk-grade behavioural assessment.</p>
+<p>Leading the CoE's digital platforms: the KalaVigyan research platform, field documentation, design workshops, four 3D museums and the CMS they share, a learning study, the public site and kiosk-grade behavioural assessment.</p>
 </td>
 <td width="33%" valign="top">
 <img src="assets/icons/book-open.svg" width="40" alt=""/><br/>
@@ -43,6 +43,15 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 </td>
 </tr>
 </table>
+
+<br/>
+
+## <img src="assets/icons/sparkles.svg" width="34" align="top" alt=""/>&nbsp; New in December 2026
+
+- **31 December**: the four museums now load their large files from a CDN, with the site itself as the fallback, and a visitor on a slow line can [enter without waiting](https://carved-mountain.vercel.app)
+- **29 December**: [The Great Bell](https://great-bell.vercel.app) opened, a museum of metal and the fourth of the 3D museums
+- **28 December**: [Field Repository](https://github.com/craftecosystem-ui/documentation-portal/releases/latest) and [Design Prototype Workshop](https://github.com/craftecosystem-ui/designer-portal/releases/latest) 0.0.12, on the web and on Android
+- **25 December**: [Sutradhar](https://github.com/craftecosystem-ui/sutradhar) went live, one CMS for every museum, and the [Centre's website](https://aicraft.iitkgp.ac.in/) became readable in English and 22 Indian languages
 
 <br/>
 
@@ -87,6 +96,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <li><b>Multi-agent orchestration</b> (LangGraph, LangChain, DSPy)</li>
 <li>Typed tool contracts: <b>the model decides, the code verifies</b></li>
 <li>Loop breakers, retries, human handoff and graceful refusal</li>
+<li><b>MCP servers with OAuth 2.1</b>, where an agent proposes and checks decide what passes</li>
 <li>Agents over legacy CRMs, undocumented APIs and unstructured S3 data</li>
 </ul>
 </td>
@@ -138,7 +148,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <ul>
 <li><b>Next.js 16 / React 19</b>, TypeScript, Tailwind</li>
 <li><b>Kotlin + Jetpack Compose</b> Android apps with offline-first sync</li>
-<li>Real-time <b>3D museums</b> and scroll-driven <b>WebGL</b> in Three.js and React Three Fiber</li>
+<li>Real-time <b>3D museums</b> and scroll-driven <b>WebGL</b> in Three.js and React Three Fiber, with light baked in <b>Blender</b></li>
 <li>Automated <b>.docx / PDF report generation</b> with prose, tables and photos</li>
 <li>Headless CMSs and admin consoles</li>
 </ul>
@@ -159,7 +169,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <h3><img src="assets/icons/shield-check.svg" width="32" align="top" alt=""/>&nbsp; Evaluation & trustworthy AI</h3>
 <ul>
 <li>Eval frameworks for <b>retrieval, recommendations and LLM output</b></li>
-<li><b>Hallucination mitigation</b> (published) and abstention-aware design</li>
+<li><b>Hallucination mitigation</b> (paper in preparation) and abstention-aware design</li>
 <li>Drift detection and monitoring with <b>Weights & Biases</b>: <b>>93%</b> accuracy held post-deployment</li>
 <li>Human feedback loops, double scoring, audit trails</li>
 <li>HIPAA / GDPR-aligned delivery for healthcare clients</li>
@@ -180,25 +190,39 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 
 <sub>Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform: digital infrastructure for documenting, studying and presenting India's handicrafts. Every repository lives in <a href="https://github.com/craftecosystem-ui">craftecosystem-ui</a>.</sub>
 
-<h4><img src="assets/icons/box.svg" width="26" align="top" alt=""/>&nbsp; Three museums you walk through in the browser</h4>
+<h4><img src="assets/icons/box.svg" width="26" align="top" alt=""/>&nbsp; Four museums you walk through in the browser</h4>
 
 <p align="center">
-<a href="https://carved-mountain.vercel.app"><img src="assets/work/carved-mountain.webp" width="32%" alt="Inside The Carved Mountain: a sandstone court with a tiered tower and carved palace walls"/></a>
-<a href="https://clay-traditions.vercel.app/"><img src="assets/work/clay-traditions.webp" width="32%" alt="Inside Clay Traditions: a coffered dome over a lotus pool, with Bankura horses on a plinth"/></a>
-<a href="https://hand-block-museum.vercel.app/"><img src="assets/work/hand-block.webp" width="32%" alt="Inside Hand Block Printing: printed cloths hang under a skylight around a map of India"/></a>
+<a href="https://great-bell.vercel.app"><img src="assets/work/great-bell.webp" width="49%" alt="The Great Bell in the evening: a chain bridge leads over the clouds to one huge bell inside great rings of metal"/></a>
+<a href="https://carved-mountain.vercel.app"><img src="assets/work/carved-mountain.webp" width="49%" alt="The court of The Carved Mountain: a tiered stone tower between carved palace walls"/></a>
+<a href="https://clay-traditions.vercel.app/"><img src="assets/work/clay-traditions.webp" width="49%" alt="Inside Clay Traditions: a coffered dome over a round pool with a red lotus"/></a>
+<a href="https://hand-block-museum.vercel.app/"><img src="assets/work/hand-block.webp" width="49%" alt="Inside Hand Block Printing: printed cloth on a dark red wall, with a case of carved blocks under a skylight"/></a>
 </p>
 
-<p><a href="https://carved-mountain.vercel.app"><b>The Carved Mountain</b></a> is a palace cut from one mountain: a hall of sixty-four pillars, a vaulted nave, a marble gallery and a stepwell with a waterfall. The sculpture is scanned, any piece turns in the light of its own room, and a printable guide and QR labels serve readers without 3D. <a href="https://clay-traditions.vercel.app/"><b>Clay Traditions</b></a> gathers Bankura terracotta, the votive plaques of Molela and Longpi black pottery in one pavilion, and <a href="https://hand-block-museum.vercel.app/"><b>Hand Block Printing</b></a> walks the craft of carved wood, natural dye and cloth. Real-time 3D, with a curators' studio behind all three.</p>
-<sub><code>Next.js 16</code> <code>React 19</code> <code>Three.js</code> <code>React Three Fiber</code> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-stone">stone</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-clay">clay</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough">block printing</a></sub>
+- <a href="https://great-bell.vercel.app"><b>The Great Bell</b></a>, metal: one bell above the clouds. Eight bells show how metal is worked, seven rings show what it is for, and a gong carries you up the shaft. 665 works made by people, nearly all scanned from the real object, and 6 pieces of ore and native metal.
+- <a href="https://carved-mountain.vercel.app"><b>The Carved Mountain</b></a>, stone: a palace cut from one mountain, with a hall of sixty-four pillars, a vaulted nave, a marble gallery and a stepwell with a waterfall. 186 scanned works, and any piece turns in the light of its own room. A printable guide and QR labels serve readers without 3D.
+- <a href="https://clay-traditions.vercel.app/"><b>Clay Traditions</b></a>: Bankura terracotta, the votive plaques of Molela and Longpi black pottery under one terracotta dome, with eighteen more traditions in the north wing.
+- <a href="https://hand-block-museum.vercel.app/"><b>Hand Block Printing</b></a>: the craft of carved wood, natural dye and cloth. Zoom to the thread, print your own cloth and hang it on the wall.
+
+<p>All four are free, need no install, and can be used in <b>English and 22 Indian languages</b>.</p>
+<sub><code>Next.js 16</code> <code>React 19</code> <code>Three.js</code> <code>React Three Fiber</code> <code>Blender</code> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-metal">metal</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-stone">stone</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough-clay">clay</a> · <a href="https://github.com/craftecosystem-ui/virtual-walkthrough">block printing</a></sub>
 
 <br/><br/>
 
 <table>
 <tr>
 <td colspan="2" valign="top">
+<a href="https://github.com/craftecosystem-ui/sutradhar"><img src="assets/work/sutradhar.webp" width="760" alt="Sutradhar, the page Today of the hand block museum with example data: what waits to be published, answered and translated, and the latest works"/></a>
+<h4><img src="assets/icons/layers.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://github.com/craftecosystem-ui/sutradhar">Sutradhar</a>: one CMS for all four museums</h4>
+<p>Curators change works, words, rooms, light, sound and languages in one place, by hand or with an agent of their own. Every change is a <b>draft first</b>, is checked by the museum's own rules, and reaches visitors <b>only when a person publishes it</b>. A new museum joins with a manifest, a gate and a ledger made from its own repository, and needs no new admin.</p>
+<sub><code>Next.js 16</code> <code>React 19</code> <code>Postgres 17</code> <code>MCP + OAuth 2.1</code> · <a href="https://sutradhar-museums.vercel.app">sign-in for curators</a> · <a href="https://github.com/craftecosystem-ui/sutradhar">repo</a></sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <a href="https://kalavigyan.vercel.app"><img src="assets/work/kalavigyan.webp" width="760" alt="KalaVigyan: the home page with a Konark stone carving specimen and its cited steps"/></a>
 <h4><img src="assets/icons/book-open.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://kalavigyan.vercel.app">KalaVigyan</a>: India's crafts and the science behind them</h4>
-<p>A research platform where every craft on the IIT master list reads as a <b>monograph of cited facts</b>, from its process and chemistry to its place, its people and its pictures. A question in <b>any of thirteen languages</b> is answered at the depth the reader picks, with <b>a source under every sentence</b>; a sentence without one is never shown. The knowledge is built by contributors' AI agents through an <b>MCP server whose gates check every quote against its source</b>, mapped on a craft atlas, read aloud word by word, and released as open data under CC BY 4.0.</p>
+<p>A research platform where every craft on the IIT master list reads as a <b>monograph of cited facts</b>, from its process and chemistry to its place, its people and its pictures. <b>Twelve large monographs are built by hand</b>, with interactive figures and maps of India that zoom. A question in <b>any of thirteen languages</b> is answered at the depth the reader picks, with <b>a source under every sentence</b>; a sentence without one is never shown. The knowledge is built by contributors' AI agents through an <b>MCP server whose gates check every quote against its source</b>, mapped on a craft atlas, read aloud word by word, and released as open data under CC BY 4.0.</p>
 <sub><code>Next.js</code> <code>TypeScript</code> <code>Python</code> <code>MCP + OAuth 2.1</code> <code>13 languages</code> · <a href="https://github.com/craftecosystem-ui/KalaVigyan">repo</a></sub>
 </td>
 </tr>
@@ -207,20 +231,20 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <a href="https://field-repository.vercel.app/"><img src="assets/work/field-repository.webp" width="370" alt="The Field Repository Data screen: an artisan record with its files, a folder download in progress and the review status"/></a>
 <h4><img src="assets/icons/notebook-pen.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://field-repository.vercel.app/">Field Repository</a></h4>
 <p>Field documentation for artisan crafts: record artisans, products, processes, tools and workshops, and run <b>structured interviews that transcribe themselves</b>, all captured <b>offline, in the field</b>. <b>Ask the archive</b> puts one question to many recordings and answers with checked citations, and thematic coding, field-visit reports and usage analytics turn the recordings into research.</p>
-<sub><code>Kotlin</code> <code>Jetpack Compose</code> <code>FastAPI</code> <code>Next.js</code> <code>Speech-to-text</code> · <a href="https://github.com/craftecosystem-ui/documentation-portal">repo</a></sub>
+<sub><code>Kotlin</code> <code>Jetpack Compose</code> <code>FastAPI</code> <code>Next.js</code> <code>Speech-to-text</code> · <a href="https://github.com/craftecosystem-ui/documentation-portal/releases/latest">Android 0.0.12</a> · <a href="https://github.com/craftecosystem-ui/documentation-portal">repo</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://designer-repository.vercel.app/"><img src="assets/work/designer-repository.webp" width="370" alt="The Designer Repository report dialog: choose sheets, answer language and rows, then export the workshop to Excel"/></a>
-<h4><img src="assets/icons/pen-tool.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://designer-repository.vercel.app/">Designer Repository</a></h4>
+<a href="https://designer-repository.vercel.app/"><img src="assets/work/designer-repository.webp" width="370" alt="The report dialog of Design Prototype Workshop: choose sheets, answer language and rows, then export the workshop to Excel"/></a>
+<h4><img src="assets/icons/pen-tool.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://designer-repository.vercel.app/">Design Prototype Workshop</a></h4>
 <p>API-first, full-stack app for craft and textile designers running design and prototype workshops. It captures every stage on phone or browser, then <b>writes the workshop report</b> (prose, tables, photographs) as <code>.docx</code> or PDF. It shares the archive questions, coding and analytics of the Field Repository and <b>links an artisan across both portals</b> with their consent.</p>
-<sub><code>Kotlin</code> <code>Android</code> <code>FastAPI</code> <code>Next.js</code> <code>Document generation</code> · <a href="https://github.com/craftecosystem-ui/designer-portal">repo</a></sub>
+<sub><code>Kotlin</code> <code>Android</code> <code>FastAPI</code> <code>Next.js</code> <code>Document generation</code> · <a href="https://github.com/craftecosystem-ui/designer-portal/releases/latest">Android 0.0.12</a> · <a href="https://github.com/craftecosystem-ui/designer-portal">repo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://aicraft.iitkgp.ac.in/"><img src="assets/work/aicoe.webp" width="370" alt="The AI CoE site: the mandala has become a glowing orb above the line When craft meets intelligence"/></a>
 <h4><img src="assets/icons/globe.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://aicraft.iitkgp.ac.in/">AI CoE public platform + CMS</a></h4>
-<p>The Centre's public digital presence and the invisible CMS behind it, shipped as one application on the institute's domain. Its story chapter turns a <b>28-fold mandala into a voice-reactive AI orb</b> as the reader scrolls: the piece at the top of this page.</p>
+<p>The Centre's public digital presence and the invisible CMS behind it, shipped as one application on the institute's domain, in <b>English and 22 Indian languages</b>. Its story chapter turns a <b>28-fold mandala into a voice-reactive AI orb</b> as the reader scrolls: the piece at the top of this page.</p>
 <sub><code>Next.js</code> <code>TypeScript</code> <code>Headless CMS</code> <code>WebGL</code> · <a href="https://github.com/craftecosystem-ui/cxa-cms">repo</a></sub>
 </td>
 <td width="50%" valign="top">
@@ -364,14 +388,14 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 
 | Project | What it does |
 |---|---|
-| [ModelFlow](https://model-flow-three.vercel.app) | ER-diagram and DFD editor with bidirectional diagram ↔ schema sync |
+| [ModelFlow](https://github.com/ankits1802/ModelFlow) | ER-diagram and DFD editor with bidirectional diagram ↔ schema sync |
 | [TransactionFlowAnalyser](https://transaction-flow-analyser.vercel.app) | Conflict graphs, recoverability and deadlock detection for transaction schedules |
 | [Relationator](https://relationator.vercel.app) | Functional dependencies, relational algebra, decomposition checks, NL → SQL |
-| [EduQuery](https://edu-query-nu.vercel.app) | Citation-backed assistant for SQL and database theory |
+| [EduQuery](https://github.com/ankits1802/EduQuery) | Citation-backed assistant for SQL and database theory |
 | [Sign-A-Line](https://sign-a-line.vercel.app) | Real-time ASL → text with MediaPipe |
 | [DocuWise](https://docu-wise.vercel.app) | Document analysis with natural-language Q&A |
 | [Predictron](https://predictron.vercel.app) | Anomaly detection and failure prediction dashboard |
-| [Imaginoir](https://imaginoir.vercel.app) · [FineTune](https://fine-tune-alpha.vercel.app) | Text-to-abstract-art and text-to-music (Magenta.js) |
+| [Imaginoir](https://imaginoir.vercel.app) · [FineTune](https://github.com/ankits1802/FineTune) | Text-to-abstract-art and text-to-music (Magenta.js) |
 | [Translingua](https://translingua-web.vercel.app) · [CuriousCasa](https://github.com/ankits1802/CuriousCasa) | Multilingual translation; multi-agent smart-home assistant |
 
 </details>
@@ -409,23 +433,23 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <tr><td><b>Cloud & infra</b></td><td><img src="https://skillicons.dev/icons?i=aws,gcp,docker,terraform,githubactions,vercel,firebase,linux,bash,powershell,git&perline=13" alt="Cloud and DevOps"/></td></tr>
 <tr><td><b>Electronics</b></td><td><img src="https://skillicons.dev/icons?i=arduino,c,cpp&perline=13" alt="Electronics"/></td></tr>
 <tr><td><b>AI stack</b></td><td>
-<img src="https://img.shields.io/badge/LangChain-0b1229?style=flat-square&logo=langchain&logoColor=7dd3fc"/>
-<img src="https://img.shields.io/badge/LangGraph-0b1229?style=flat-square&logo=langgraph&logoColor=7dd3fc"/>
-<img src="https://img.shields.io/badge/LlamaIndex-0b1229?style=flat-square"/>
-<img src="https://img.shields.io/badge/DSPy-0b1229?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hugging_Face-0b1229?style=flat-square&logo=huggingface&logoColor=fbbf24"/>
-<img src="https://img.shields.io/badge/Claude-0b1229?style=flat-square&logo=anthropic&logoColor=e2e8f0"/>
-<img src="https://img.shields.io/badge/OpenAI-0b1229?style=flat-square"/>
-<img src="https://img.shields.io/badge/Gemini-0b1229?style=flat-square&logo=googlegemini&logoColor=8ab4f8"/>
-<img src="https://img.shields.io/badge/Diffusers_·_SDXL-0b1229?style=flat-square"/>
-<img src="https://img.shields.io/badge/FAISS-0b1229?style=flat-square"/>
-<img src="https://img.shields.io/badge/Qdrant-0b1229?style=flat-square&logo=qdrant&logoColor=f472b6"/>
-<img src="https://img.shields.io/badge/Pinecone-0b1229?style=flat-square"/>
-<img src="https://img.shields.io/badge/pgvector-0b1229?style=flat-square"/>
-<img src="https://img.shields.io/badge/Weights_&_Biases-0b1229?style=flat-square&logo=weightsandbiases&logoColor=fbbf24"/>
-<img src="https://img.shields.io/badge/ONNX-0b1229?style=flat-square&logo=onnx&logoColor=e2e8f0"/>
-<img src="https://img.shields.io/badge/SageMaker-0b1229?style=flat-square"/>
-<img src="https://img.shields.io/badge/Whisper_·_Deepgram-0b1229?style=flat-square"/>
+<img src="https://img.shields.io/badge/LangChain-0b1229?style=flat-square&logo=langchain&logoColor=7dd3fc" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-0b1229?style=flat-square&logo=langgraph&logoColor=7dd3fc" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/LlamaIndex-0b1229?style=flat-square" alt="LlamaIndex"/>
+<img src="https://img.shields.io/badge/DSPy-0b1229?style=flat-square" alt="DSPy"/>
+<img src="https://img.shields.io/badge/Hugging_Face-0b1229?style=flat-square&logo=huggingface&logoColor=fbbf24" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/Claude-0b1229?style=flat-square&logo=anthropic&logoColor=e2e8f0" alt="Claude"/>
+<img src="https://img.shields.io/badge/OpenAI-0b1229?style=flat-square" alt="OpenAI"/>
+<img src="https://img.shields.io/badge/Gemini-0b1229?style=flat-square&logo=googlegemini&logoColor=8ab4f8" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Diffusers_·_SDXL-0b1229?style=flat-square" alt="Diffusers · SDXL"/>
+<img src="https://img.shields.io/badge/FAISS-0b1229?style=flat-square" alt="FAISS"/>
+<img src="https://img.shields.io/badge/Qdrant-0b1229?style=flat-square&logo=qdrant&logoColor=f472b6" alt="Qdrant"/>
+<img src="https://img.shields.io/badge/Pinecone-0b1229?style=flat-square" alt="Pinecone"/>
+<img src="https://img.shields.io/badge/pgvector-0b1229?style=flat-square" alt="pgvector"/>
+<img src="https://img.shields.io/badge/Weights_&_Biases-0b1229?style=flat-square&logo=weightsandbiases&logoColor=fbbf24" alt="Weights &amp; Biases"/>
+<img src="https://img.shields.io/badge/ONNX-0b1229?style=flat-square&logo=onnx&logoColor=e2e8f0" alt="ONNX"/>
+<img src="https://img.shields.io/badge/SageMaker-0b1229?style=flat-square" alt="SageMaker"/>
+<img src="https://img.shields.io/badge/Whisper_·_Deepgram-0b1229?style=flat-square" alt="Whisper · Deepgram"/>
 </td></tr>
 </table>
 
