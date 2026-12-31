@@ -49,8 +49,8 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 ## <img src="assets/icons/sparkles.svg" width="34" align="top" alt=""/>&nbsp; New in December 2026
 
 - **31 December**: the four museums now load their large files from a CDN, with the site itself as the fallback, and a visitor on a slow line can [enter without waiting](https://carved-mountain.vercel.app)
+- **31 December**: [Field Repository](https://github.com/craftecosystem-ui/documentation-portal/releases/latest) and [Design Prototype Workshop](https://github.com/craftecosystem-ui/designer-portal/releases/latest) 0.0.13. The Android apps write down speech on the phone itself, without internet, in 13 languages: Hindi, Urdu, Punjabi, Bengali, Marathi, Gujarati, Odia, Assamese, Tamil, Telugu, Kannada, Malayalam and English. The speech models are [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) by Telegram Messenger, under Apache 2.0
 - **29 December**: [The Great Bell](https://great-bell.vercel.app) opened, a museum of metal and the fourth of the 3D museums
-- **28 December**: [Field Repository](https://github.com/craftecosystem-ui/documentation-portal/releases/latest) and [Design Prototype Workshop](https://github.com/craftecosystem-ui/designer-portal/releases/latest) 0.0.12, on the web and on Android
 - **25 December**: [Sutradhar](https://github.com/craftecosystem-ui/sutradhar) went live, one CMS for every museum, and the [Centre's website](https://aicraft.iitkgp.ac.in/) became readable in English and 22 Indian languages
 
 <br/>
@@ -140,6 +140,7 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <li>Real-time <b>STT → LLM → TTS</b> voice agents tuned for latency</li>
 <li><b>Whisper and Deepgram</b> transcription pipelines</li>
 <li>Interviews that <b>transcribe themselves</b>, offline-captured in the field</li>
+<li><b>On-device dictation in 13 languages</b> in two Android apps, with the open TinyASR models</li>
 <li>Multilingual, voice-optional kiosk interactions</li>
 </ul>
 </td>
@@ -230,14 +231,14 @@ Right now I do two jobs that feed each other. I'm a **Senior AI Engineer at [Ska
 <td width="50%" valign="top">
 <a href="https://field-repository.vercel.app/"><img src="assets/work/field-repository.webp" width="370" alt="The Field Repository Data screen: an artisan record with its files, a folder download in progress and the review status"/></a>
 <h4><img src="assets/icons/notebook-pen.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://field-repository.vercel.app/">Field Repository</a></h4>
-<p>Field documentation for artisan crafts: record artisans, products, processes, tools and workshops, and run <b>structured interviews that transcribe themselves</b>, all captured <b>offline, in the field</b>. <b>Ask the archive</b> puts one question to many recordings and answers with checked citations, and thematic coding, field-visit reports and usage analytics turn the recordings into research.</p>
-<sub><code>Kotlin</code> <code>Jetpack Compose</code> <code>FastAPI</code> <code>Next.js</code> <code>Speech-to-text</code> · <a href="https://github.com/craftecosystem-ui/documentation-portal/releases/latest">Android 0.0.12</a> · <a href="https://github.com/craftecosystem-ui/documentation-portal">repo</a></sub>
+<p>Field documentation for artisan crafts: record artisans, products, processes, tools and workshops, and run <b>structured interviews that transcribe themselves</b>, all captured <b>offline, in the field</b>. On Android, dictation works without internet in 13 languages. <b>Ask the archive</b> puts one question to many recordings and answers with checked citations, and thematic coding, field-visit reports and usage analytics turn the recordings into research.</p>
+<sub><code>Kotlin</code> <code>Jetpack Compose</code> <code>FastAPI</code> <code>Next.js</code> <code>Speech-to-text</code> · <a href="https://github.com/craftecosystem-ui/documentation-portal/releases/latest">Android 0.0.13</a> · <a href="https://github.com/craftecosystem-ui/documentation-portal">repo</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://designer-repository.vercel.app/"><img src="assets/work/designer-repository.webp" width="370" alt="The report dialog of Design Prototype Workshop: choose sheets, answer language and rows, then export the workshop to Excel"/></a>
 <h4><img src="assets/icons/pen-tool.svg" width="26" align="top" alt=""/>&nbsp; <a href="https://designer-repository.vercel.app/">Design Prototype Workshop</a></h4>
 <p>API-first, full-stack app for craft and textile designers running design and prototype workshops. It captures every stage on phone or browser, then <b>writes the workshop report</b> (prose, tables, photographs) as <code>.docx</code> or PDF. It shares the archive questions, coding and analytics of the Field Repository and <b>links an artisan across both portals</b> with their consent.</p>
-<sub><code>Kotlin</code> <code>Android</code> <code>FastAPI</code> <code>Next.js</code> <code>Document generation</code> · <a href="https://github.com/craftecosystem-ui/designer-portal/releases/latest">Android 0.0.12</a> · <a href="https://github.com/craftecosystem-ui/designer-portal">repo</a></sub>
+<sub><code>Kotlin</code> <code>Android</code> <code>FastAPI</code> <code>Next.js</code> <code>Document generation</code> · <a href="https://github.com/craftecosystem-ui/designer-portal/releases/latest">Android 0.0.13</a> · <a href="https://github.com/craftecosystem-ui/designer-portal">repo</a></sub>
 </td>
 </tr>
 <tr>
